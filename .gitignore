@@ -7,3 +7,6 @@ next-env.d.ts
 .website-recreation
 .website-factory/assets/originals
 .website-factory/research
+
+.vercel
+.env*
