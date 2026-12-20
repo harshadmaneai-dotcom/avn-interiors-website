@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0",
+  "core": {
+    "officialName": null,
+    "brandName": null,
+    "industry": "unclassified",
+    "model": null,
+    "locations": [],
+    "regions": [],
+    "languages": [],
+    "country": null,
+    "currency": null,
+    "website": null,
+    "socialProfiles": [],
+    "contacts": [],
+    "description": null,
+    "products": [],
+    "services": [],
+    "offers": [],
+    "pricing": [],
+    "team": [],
+    "credentials": [],
+    "brand": {},
+    "audiences": [],
+    "conversionObjectives": [],
+    "assets": []
+  },
+  "extensions": {},
+  "evidence": []
+}

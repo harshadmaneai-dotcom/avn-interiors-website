@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0",
+  "system": "website-factory",
+  "projectId": "09-avn-interiors",
+  "createdAt": "2026-12-20T08:11:57.628Z",
+  "business": {
+    "identifier": "https://www.avninteriors.com/",
+    "name": "AVN Interiors",
+    "industry": "Interior design",
+    "confirmed": true,
+    "branch": "Mumbai, Maharashtra, India"
+  },
+  "designReference": "https://www.thedesigninteriors.com/",
+  "designMode": "exact-reference",
+  "mode": "autopilot",
+  "phase": "delivered",
+  "stack": "Next.js 16 (App Router) + TypeScript + native CSS design system",
+  "sources": [
+    "https://www.avninteriors.com/",
+    "https://www.avninteriors.com/about",
+    "https://www.avninteriors.com/contact",
+    "https://www.avninteriors.com/portfolio",
+    "https://www.avninteriors.com/digital-features",
+    "https://www.avninteriors.com/magzine-features",
+    "https://www.avninteriors.com/juhu",
+    "https://www.avninteriors.com/h-house",
+    "https://www.avninteriors.com/v-house",
+    "https://www.avninteriors.com/a-house",
+    "https://www.avninteriors.com/ls-office",
+    "https://www.avninteriors.com/k-house",
+    "https://www.avninteriors.com/m-house",
+    "https://www.avninteriors.com/l-house",
+    "https://www.avninteriors.com/avn-house",
+    "https://www.avninteriors.com/level-the-residence",
+    "https://www.avninteriors.com/khar",
+    "https://www.avninteriors.com/l-w-c",
+    "https://www.avninteriors.com/tt-house",
+    "https://www.avninteriors.com/india-bulls-blu",
+    "https://www.avninteriors.com/n-house",
+    "https://www.thedesigninteriors.com/ (design reference only — no content or assets reused)"
+  ],
+  "ownerCorrections": [],
+  "claimsRequiringVerification": [
+    "10-step process copy and 'You receive' lines (studio-written, not on the old site)",
+    "FAQ answers (written from published facts)",
+    "Per-project descriptions (written from published name, location, area and year)",
+    "Contact form has no server endpoint: it prepares a WhatsApp or email message for the visitor to send"
+  ],
+  "assets": [
+    {
+      "type": "photography",
+      "source": "https://www.avninteriors.com/ (Wix public media)",
+      "count": 216,
+      "originals": ".website-factory/assets/originals",
+      "webReady": "public/images",
+      "rights": "AVN Interiors' own published photographs — appropriate for the studio's website; client confirmation advised before launch"
+    }
+  ],
+  "deliverables": {
+    "site": "Next.js app in project root",
+    "github": "https://github.com/harshadmaneai-dotcom/avn-interiors-website",
+    "vercel": "https://avn-interiors-website.vercel.app"
+  }
+}

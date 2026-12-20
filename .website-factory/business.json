@@ -1,0 +1,29 @@
+{
+  "name": "AVN Interiors",
+  "shortName": "AVN",
+  "website": "https://www.avninteriors.com/",
+  "industry": "Interior design",
+  "businessType": "Design studio",
+  "businessModel": "Bespoke interior design services for residential, commercial and workplace projects",
+  "country": "India",
+  "region": "Mumbai, Maharashtra",
+  "language": "English (India)",
+  "currency": "INR",
+  "founded": 2011,
+  "founder": "Aditi Vora Nair",
+  "services": ["Residential interiors", "Commercial interiors", "Workplace interiors"],
+  "address": "Soni House, 4th N.S Road, JVPD Scheme, Vile Parle W, Mumbai 400056, Maharashtra, India",
+  "phone": "+91 98196 90329",
+  "email": "info@avninteriors.com",
+  "founderEmail": "aditivoranair@avninteriors.com",
+  "social": {
+    "instagram": "https://www.instagram.com/avninteriors/",
+    "pinterest": "https://in.pinterest.com/avninteririors/interior-designer-in-mumbai-avninteriorscom/"
+  },
+  "recognition": ["Leading Interior Design Firm of 2019 · Maharashtra", "Best of Houzz 2019"],
+  "press": ["Architectural Digest", "India Today", "Delightfull", "Archisense", "Good Homes"],
+  "projectCount": 15,
+  "teamSize": 9,
+  "conversionGoals": ["Phone call", "WhatsApp enquiry", "Contact form enquiry", "Portfolio exploration"],
+  "customers": ["Homeowners in Mumbai", "Business owners and office occupiers in Mumbai", "NRI and outstation clients with projects in India"]
+}

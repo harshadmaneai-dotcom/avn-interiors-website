@@ -1,0 +1,46 @@
+// Image paths for shared site imagery. Source: AVN Interiors public website, optimised locally.
+
+export const siteImages = {
+  statement: '/images/projects/h-house/05.jpg',
+  cta: '/images/projects/k-house/05.jpg',
+  pageHeroes: {
+    studio: '/images/projects/k-house/03.jpg',
+    projects: '/images/projects/tranquility/01.jpg',
+    process: '/images/projects/ls-office/06.jpg',
+    contact: '/images/projects/l-house/02.jpg',
+    residential: '/images/projects/h-house/02.jpg',
+    commercial: '/images/projects/a-house/05.jpg',
+    workplace: '/images/projects/ls-office/08.jpg',
+    features: '/images/projects/aikyam/01.jpg',
+  },
+  founder: '/images/site/about/02.jpg',
+  team: [
+    '/images/site/about/04.jpg',
+    '/images/site/about/05.jpg',
+    '/images/site/about/06.jpg',
+    '/images/site/about/07.jpg',
+    '/images/site/about/08.jpg',
+    '/images/site/about/09.jpg',
+    '/images/site/about/10.jpg',
+    '/images/site/about/11.jpg',
+    '/images/site/about/12.jpg',
+  ],
+  featureImages: [
+    '/images/site/digital-features/01.jpg',
+    '/images/site/digital-features/02.jpg',
+    '/images/site/digital-features/03.jpg',
+    '/images/site/digital-features/04.jpg',
+    '/images/site/digital-features/05.jpg',
+    '/images/site/digital-features/06.jpg',
+  ],
+  magazineScans: [
+    '/images/site/magzine-features/01.jpg',
+    '/images/site/magzine-features/02.jpg',
+    '/images/site/magzine-features/03.jpg',
+    '/images/site/magzine-features/04.jpg',
+    '/images/site/magzine-features/05.jpg',
+    '/images/site/magzine-features/06.jpg',
+    '/images/site/magzine-features/07.jpg',
+    '/images/site/magzine-features/08.jpg',
+  ],
+};

@@ -1,0 +1,21 @@
+{
+  "businessIdentifier": "https://www.avninteriors.com/",
+  "industry": "unclassified",
+  "steps": [
+    "Resolve the business identity and correct branch",
+    "Collect public authoritative sources",
+    "Record each claim with URL, retrieval time and confidence",
+    "Identify missing and conflicting facts",
+    "Collect only publicly accessible assets with provenance",
+    "Build a reusable brief before implementation"
+  ],
+  "sourcePriority": [
+    "official business website",
+    "official profile or directory",
+    "public authority or regulator",
+    "other reputable source"
+  ],
+  "limitations": [
+    "Search and social discovery depend on host agent browser/search access; no paid APIs are called by this tool."
+  ]
+}

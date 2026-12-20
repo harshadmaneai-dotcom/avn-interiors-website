@@ -1,0 +1,3074 @@
+{
+  "source": "https://www.avninteriors.com",
+  "retrievedAt": "2026-12-20T08:24:55.152Z",
+  "assets": [
+    {
+      "file": "0a0f8f_8c0dab294c0e43a6a9bfa54cce0f12ce.png",
+      "mediaId": "0a0f8f_8c0dab294c0e43a6a9bfa54cce0f12ce~mv2.png",
+      "source": "https://static.wixstatic.com/media/0a0f8f_8c0dab294c0e43a6a9bfa54cce0f12ce~mv2.png",
+      "retrievedAt": "2026-12-20T08:14:51.195Z",
+      "bytes": 15429,
+      "sha256": "100e3bd30c63b80ab70f7d4e059a446185d84f3c6886d6c5a238491e3bf0b994",
+      "pages": [
+        "/",
+        "/about",
+        "/portfolio",
+        "/contact",
+        "/h-house",
+        "/ls-office",
+        "/digital-features",
+        "/magzine-features",
+        "/juhu",
+        "/v-house",
+        "/a-house",
+        "/k-house",
+        "/m-house",
+        "/l-house",
+        "/avn-house",
+        "/level-the-residence",
+        "/khar",
+        "/l-w-c",
+        "/tt-house",
+        "/india-bulls-blu",
+        "/n-house",
+        "/4th-project",
+        "/5th-project",
+        "/6th-project"
+      ],
+      "alt": [
+        "Avn logo_edited.png"
+      ]
+    },
+    {
+      "file": "0a0f8f_b35609a9844448daa9f30c6b508c1bc7.jpg",
+      "mediaId": "0a0f8f_b35609a9844448daa9f30c6b508c1bc7~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b35609a9844448daa9f30c6b508c1bc7~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:14:55.571Z",
+      "bytes": 22605957,
+      "sha256": "5e5f00ed431379c8901d6b14053ddb4352e8412e955ae1f5ecb30d8c0d7995f0",
+      "pages": [
+        "/",
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_3715.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_efeb6ec825604edb81fbd8b1a24d73b4.jpg",
+      "mediaId": "0a0f8f_efeb6ec825604edb81fbd8b1a24d73b4~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_efeb6ec825604edb81fbd8b1a24d73b4~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:14:58.666Z",
+      "bytes": 20646344,
+      "sha256": "5c4f3ce27541cfa6cbc3ed298d79c23ede0568c9b1fe3fc02787bb0e86c4381a",
+      "pages": [
+        "/",
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_3755.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_f23983470ffe4307acde863f15ea1454.jpg",
+      "mediaId": "0a0f8f_f23983470ffe4307acde863f15ea1454~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_f23983470ffe4307acde863f15ea1454~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:00.529Z",
+      "bytes": 2674855,
+      "sha256": "8fd18154d83c92eec5a01ff253c66789b9a542f0502cb1c8f39e7894d7569294",
+      "pages": [
+        "/"
+      ],
+      "alt": []
+    },
+    {
+      "file": "0a0f8f_b0550e918a7d482f87b4ab5a95d09799.jpg",
+      "mediaId": "0a0f8f_b0550e918a7d482f87b4ab5a95d09799~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b0550e918a7d482f87b4ab5a95d09799~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:03.241Z",
+      "bytes": 7242890,
+      "sha256": "f74ae3295e82c8253a8f1f5c4f29de42ac4e177c04779508dca300dee0464630",
+      "pages": [
+        "/"
+      ],
+      "alt": [
+        "LIVING AREA-4.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_0d167ad2756742c98043bd1d78e3fcdd.jpg",
+      "mediaId": "0a0f8f_0d167ad2756742c98043bd1d78e3fcdd~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_0d167ad2756742c98043bd1d78e3fcdd~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:05.663Z",
+      "bytes": 7175411,
+      "sha256": "66f7f0cfa5c8625c039213262efd0cefcd4bc324e637d189269f8213d8f8a759",
+      "pages": [
+        "/"
+      ],
+      "alt": [
+        "staircase 2.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_3c3148f8094849448c2b08de678f4d4b.jpg",
+      "mediaId": "0a0f8f_3c3148f8094849448c2b08de678f4d4b~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_3c3148f8094849448c2b08de678f4d4b~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:07.567Z",
+      "bytes": 4134303,
+      "sha256": "8a3fdc2b0f39ba389de79bcf21881656cf9dc6f01c513fddd1102b799e5410f3",
+      "pages": [
+        "/"
+      ],
+      "alt": []
+    },
+    {
+      "file": "0a0f8f_e896c06231254ff684c14848a5c4d582.jpg",
+      "mediaId": "0a0f8f_e896c06231254ff684c14848a5c4d582~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_e896c06231254ff684c14848a5c4d582~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:11.213Z",
+      "bytes": 18893278,
+      "sha256": "78fc987b0074126ddaf089bc4ca6d3a8f65dec63124d61656cfa60d186a24546",
+      "pages": [
+        "/"
+      ],
+      "alt": []
+    },
+    {
+      "file": "0a0f8f_77c9fad123224a32847a3964d3116d58.jpg",
+      "mediaId": "0a0f8f_77c9fad123224a32847a3964d3116d58~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_77c9fad123224a32847a3964d3116d58~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:14.049Z",
+      "bytes": 6817526,
+      "sha256": "0135bff567b4bc4c42b388566d6f3c4936cc489c322fdae4443a5abc1fda0df9",
+      "pages": [
+        "/"
+      ],
+      "alt": []
+    },
+    {
+      "file": "0a0f8f_64def05fb8464d6dbe77c7b7e0a08876.jpg",
+      "mediaId": "0a0f8f_64def05fb8464d6dbe77c7b7e0a08876~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_64def05fb8464d6dbe77c7b7e0a08876~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:15.718Z",
+      "bytes": 891704,
+      "sha256": "fefe44a0e18f662523269186fb80e4b888809d4473c829b663d2d96b7b9a77b2",
+      "pages": [
+        "/"
+      ],
+      "alt": [
+        "Aditi projects.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_6569583d51bd4b75b0e96b545405ce27.png",
+      "mediaId": "0a0f8f_6569583d51bd4b75b0e96b545405ce27~mv2.png",
+      "source": "https://static.wixstatic.com/media/0a0f8f_6569583d51bd4b75b0e96b545405ce27~mv2.png",
+      "retrievedAt": "2026-12-20T08:15:16.352Z",
+      "bytes": 13411,
+      "sha256": "62f593310fd49ea71195da39ee8af7490993dddc6378badd42123f758cc6d809",
+      "pages": [
+        "/",
+        "/about",
+        "/portfolio",
+        "/contact",
+        "/h-house",
+        "/ls-office",
+        "/digital-features",
+        "/magzine-features",
+        "/juhu",
+        "/v-house",
+        "/a-house",
+        "/k-house",
+        "/m-house",
+        "/l-house",
+        "/avn-house",
+        "/level-the-residence",
+        "/khar",
+        "/l-w-c",
+        "/tt-house",
+        "/india-bulls-blu",
+        "/n-house",
+        "/4th-project",
+        "/5th-project",
+        "/6th-project"
+      ],
+      "alt": []
+    },
+    {
+      "file": "0a0f8f_0e1ea16aad204b7b8ec0134e1f02ebe4.jpg",
+      "mediaId": "0a0f8f_0e1ea16aad204b7b8ec0134e1f02ebe4~mv2.jpeg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_0e1ea16aad204b7b8ec0134e1f02ebe4~mv2.jpeg",
+      "retrievedAt": "2026-12-20T08:15:17.517Z",
+      "bytes": 1038512,
+      "sha256": "ffdb32df979014d81d521247eb68b021ff52cc88519cd5e95fe69eaf142261e2",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "About.jpeg"
+      ]
+    },
+    {
+      "file": "0a0f8f_499b83cf03984a42a02d3c5112921a86.webp",
+      "mediaId": "0a0f8f_499b83cf03984a42a02d3c5112921a86~mv2.webp",
+      "source": "https://static.wixstatic.com/media/0a0f8f_499b83cf03984a42a02d3c5112921a86~mv2.webp",
+      "retrievedAt": "2026-12-20T08:15:18.077Z",
+      "bytes": 119556,
+      "sha256": "38e1d5179004b7868f3ed41ed9896d98237c22e4b5f991e1862a0611bebbaa5a",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "Aditi Voranar.webp"
+      ]
+    },
+    {
+      "file": "0a0f8f_b7db3e7bb39f4a00ac833b985c5e0749.jpg",
+      "mediaId": "0a0f8f_b7db3e7bb39f4a00ac833b985c5e0749~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b7db3e7bb39f4a00ac833b985c5e0749~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:18.717Z",
+      "bytes": 79715,
+      "sha256": "199b9917b85d4500593ea1094dcd3e885d1af5142b3b4ff694a9b2fc27a87c29",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "avn story_edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_6f00e6aa146542638e1cb551e57369f8.jpg",
+      "mediaId": "0a0f8f_6f00e6aa146542638e1cb551e57369f8~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_6f00e6aa146542638e1cb551e57369f8~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:20.614Z",
+      "bytes": 4466795,
+      "sha256": "dbe3f1927dad9bfd1b8e5b24cbe9acf5c566b772105ec6fe9177c53406a5626b",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "Shraddha Jain.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_fb78515a53a24d6498ce70cdd8f9ca69.jpg",
+      "mediaId": "0a0f8f_fb78515a53a24d6498ce70cdd8f9ca69~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_fb78515a53a24d6498ce70cdd8f9ca69~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:22.236Z",
+      "bytes": 5417272,
+      "sha256": "ceba0d094915094d1232d303c57708202da1ce8a907a65e1d77328e8427553b7",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "Danish Shaikh.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_cab3353bd4ca46c7b4faf15ef0312ba0.jpg",
+      "mediaId": "0a0f8f_cab3353bd4ca46c7b4faf15ef0312ba0~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_cab3353bd4ca46c7b4faf15ef0312ba0~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:24.051Z",
+      "bytes": 5174336,
+      "sha256": "a681e71fe2aba1429d9987ee2349b87ae412d6754c1f9e1bbbd0930928b66551",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "FORUM SHAH.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_4fedd4320b884b7690a7da30123e1c20.jpg",
+      "mediaId": "0a0f8f_4fedd4320b884b7690a7da30123e1c20~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_4fedd4320b884b7690a7da30123e1c20~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:26.006Z",
+      "bytes": 2908017,
+      "sha256": "4be6a549e2685d2028037585211557f87266af1068e922ec2332aa685b239774",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "PRANALI GAIKAR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_5bce5f536a464f7b92f60afc759e3182.jpg",
+      "mediaId": "0a0f8f_5bce5f536a464f7b92f60afc759e3182~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_5bce5f536a464f7b92f60afc759e3182~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:27.999Z",
+      "bytes": 1701322,
+      "sha256": "981d3b466a174fe586ec55d8e56502ed5b5c61b035fe5e2801b3b34b3a8e6eba",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "VANSH VEDANT.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_e4f5f6b0ac86494fa8384c566cfa19ae.jpg",
+      "mediaId": "0a0f8f_e4f5f6b0ac86494fa8384c566cfa19ae~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_e4f5f6b0ac86494fa8384c566cfa19ae~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:29.867Z",
+      "bytes": 4307762,
+      "sha256": "55d050f875677b8bc4027fb6cf36666620e2e25b170c0126bc4e26c67699b2a0",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "POONAM PAWAR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_69a5e96178de4ea1b0d300a0f900d0be.jpg",
+      "mediaId": "0a0f8f_69a5e96178de4ea1b0d300a0f900d0be~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_69a5e96178de4ea1b0d300a0f900d0be~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:32.196Z",
+      "bytes": 4840049,
+      "sha256": "559d81569a2f579cbefd364a907e59a06fa8477dac3f614da012254904ff5dc8",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "PRIYANKA GOHIL.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_993e3a6d1ea04c7bbfc777f1b78b0534.jpg",
+      "mediaId": "0a0f8f_993e3a6d1ea04c7bbfc777f1b78b0534~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_993e3a6d1ea04c7bbfc777f1b78b0534~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:33.849Z",
+      "bytes": 4953740,
+      "sha256": "a7127748d62683dd1d86032fcf4985cabf0deabfa746eb1a0d7f11f8869ad00f",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "ASHISH MESTRI.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_a3ca9c90e5c943d090eade87f861cd02.jpg",
+      "mediaId": "0a0f8f_a3ca9c90e5c943d090eade87f861cd02~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_a3ca9c90e5c943d090eade87f861cd02~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:36.529Z",
+      "bytes": 4828871,
+      "sha256": "26128c331eb72b91f3f262546c25a9293a2dda6e301b145577ee73e59b680d08",
+      "pages": [
+        "/about"
+      ],
+      "alt": [
+        "SHUBHAM RODE.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_38be14ac16e44bbdaee27206af92449d.jpg",
+      "mediaId": "0a0f8f_38be14ac16e44bbdaee27206af92449d~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_38be14ac16e44bbdaee27206af92449d~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:40.202Z",
+      "bytes": 18484914,
+      "sha256": "93df0692607baad41305a01456a84128d690d6e7e1edc204a7498036ce0d2f90",
+      "pages": [
+        "/portfolio"
+      ],
+      "alt": [
+        "_ZC_3840.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_5908473b5add408a8788b0ae11e02607.jpg",
+      "mediaId": "0a0f8f_5908473b5add408a8788b0ae11e02607~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_5908473b5add408a8788b0ae11e02607~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:42.644Z",
+      "bytes": 7242890,
+      "sha256": "f74ae3295e82c8253a8f1f5c4f29de42ac4e177c04779508dca300dee0464630",
+      "pages": [
+        "/portfolio",
+        "/h-house"
+      ],
+      "alt": [
+        "LIVING AREA-4.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_36922239b3e44dc8bfe1b83be45263d0.jpg",
+      "mediaId": "0a0f8f_36922239b3e44dc8bfe1b83be45263d0~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_36922239b3e44dc8bfe1b83be45263d0~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:44.688Z",
+      "bytes": 11957715,
+      "sha256": "01ba72938e64da56ecc595e9c9b14d3c62c86e354742454b62c926da2623c069",
+      "pages": [
+        "/portfolio",
+        "/v-house"
+      ],
+      "alt": [
+        "_SPJ8689-Edited (1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_80bba0ea57e04b7ea17888a9950c4f32.jpg",
+      "mediaId": "0a0f8f_80bba0ea57e04b7ea17888a9950c4f32~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_80bba0ea57e04b7ea17888a9950c4f32~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:48.679Z",
+      "bytes": 25096134,
+      "sha256": "da224ffb5b599d39188fbbc38cf18c35ed5a662920f987a2b6bdd39ca4fbee07",
+      "pages": [
+        "/portfolio"
+      ],
+      "alt": [
+        "Formal Living 2 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_946e16ef854a4439be3913b70673aedb.jpg",
+      "mediaId": "0a0f8f_946e16ef854a4439be3913b70673aedb~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_946e16ef854a4439be3913b70673aedb~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:50.983Z",
+      "bytes": 7175411,
+      "sha256": "66f7f0cfa5c8625c039213262efd0cefcd4bc324e637d189269f8213d8f8a759",
+      "pages": [
+        "/portfolio",
+        "/ls-office"
+      ],
+      "alt": [
+        "staircase 2.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_38582706cdb1419287f24525eb8247b3.jpg",
+      "mediaId": "0a0f8f_38582706cdb1419287f24525eb8247b3~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_38582706cdb1419287f24525eb8247b3~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:54.373Z",
+      "bytes": 18311878,
+      "sha256": "2ade8589c5d07ee96ff0c96fd94857bb205775a1008120428bf1ed3762874261",
+      "pages": [
+        "/portfolio"
+      ],
+      "alt": [
+        "_SP_0710-Edited(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_a6bb18e17ea34323a0afb989ef57fdab.jpg",
+      "mediaId": "0a0f8f_a6bb18e17ea34323a0afb989ef57fdab~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_a6bb18e17ea34323a0afb989ef57fdab~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:55.865Z",
+      "bytes": 1540409,
+      "sha256": "0b1e87104bd35d97e099874ff9be6e60bcb29c3f5785989929544de0329696a7",
+      "pages": [
+        "/portfolio"
+      ],
+      "alt": [
+        "1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_cf9e0f9661664576b3023aec1db7ecf0.jpg",
+      "mediaId": "0a0f8f_cf9e0f9661664576b3023aec1db7ecf0~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_cf9e0f9661664576b3023aec1db7ecf0~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:15:58.700Z",
+      "bytes": 13861784,
+      "sha256": "592f6d1c915705675299fe5f1bc461b989434db7eee26c8d9910ed217a7afeb2",
+      "pages": [
+        "/portfolio",
+        "/l-house"
+      ],
+      "alt": [
+        "DSCF0720.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_de7094a939e249d9ad86aca082868973.jpg",
+      "mediaId": "0a0f8f_de7094a939e249d9ad86aca082868973~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_de7094a939e249d9ad86aca082868973~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:01.655Z",
+      "bytes": 8130340,
+      "sha256": "39b605ed27839a4e588e934eddeb57fd2586f3e6e4b3df9b675dcf39c05c6d6d",
+      "pages": [
+        "/portfolio",
+        "/avn-house"
+      ],
+      "alt": [
+        "_SP_5642-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_cc58db53f4204499845b62775baf8056.jpg",
+      "mediaId": "0a0f8f_cc58db53f4204499845b62775baf8056~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_cc58db53f4204499845b62775baf8056~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:05.124Z",
+      "bytes": 15217803,
+      "sha256": "bc2de253eb40c974da5623077dc9b65da2d6a0fb137094adf210dcfea5584384",
+      "pages": [
+        "/portfolio",
+        "/level-the-residence"
+      ],
+      "alt": [
+        "AVN_Level1_4764.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_7e5fa703704e4d58ba2928fe47818e17.jpg",
+      "mediaId": "0a0f8f_7e5fa703704e4d58ba2928fe47818e17~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_7e5fa703704e4d58ba2928fe47818e17~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:07.895Z",
+      "bytes": 9613889,
+      "sha256": "1fdba8708422729fd78b589de47bce682dede893c06e295227c80940f9ddf63f",
+      "pages": [
+        "/portfolio"
+      ],
+      "alt": [
+        "3.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_40df52cfad8a416a933da1ed5b73aa0a.jpg",
+      "mediaId": "0a0f8f_40df52cfad8a416a933da1ed5b73aa0a~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_40df52cfad8a416a933da1ed5b73aa0a~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:09.606Z",
+      "bytes": 5854215,
+      "sha256": "09bddf4d0a9ec0d5d5099cdf08aa220f60055634ca2bebd019f02c1743f3cf2d",
+      "pages": [
+        "/portfolio",
+        "/l-w-c"
+      ],
+      "alt": [
+        "_SPJ7553-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_6dba76cd00034225b07efe183a86c661.jpg",
+      "mediaId": "0a0f8f_6dba76cd00034225b07efe183a86c661~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_6dba76cd00034225b07efe183a86c661~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:12.935Z",
+      "bytes": 16784590,
+      "sha256": "e203d1bb6930040bf477bce861875103273a6739738ecebacab06dbb1af8bbb2",
+      "pages": [
+        "/portfolio",
+        "/tt-house"
+      ],
+      "alt": [
+        "DSCF8458-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_60160315684744f1ad602afd489d7e80.jpg",
+      "mediaId": "0a0f8f_60160315684744f1ad602afd489d7e80~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_60160315684744f1ad602afd489d7e80~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:16.155Z",
+      "bytes": 13356045,
+      "sha256": "387f90c9dc079d5d86f4259630726e65c820c98943f08f1ef25c09b221e1b4d5",
+      "pages": [
+        "/portfolio",
+        "/india-bulls-blu"
+      ],
+      "alt": [
+        "DSCF9184-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_889d32e92edb4a2db0cb2ac7ef5d3ec6.jpg",
+      "mediaId": "0a0f8f_889d32e92edb4a2db0cb2ac7ef5d3ec6~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_889d32e92edb4a2db0cb2ac7ef5d3ec6~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:19.596Z",
+      "bytes": 15847865,
+      "sha256": "ae9bf45e2679e513593e93e6a0d88a25c7a0ed4474fe7eb38aef7c7a952e931e",
+      "pages": [
+        "/portfolio"
+      ],
+      "alt": [
+        "AVN Shah Juhu-122edit.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_5ea672807f514f0ebd799d60a65a0ab5.jpg",
+      "mediaId": "0a0f8f_5ea672807f514f0ebd799d60a65a0ab5~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_5ea672807f514f0ebd799d60a65a0ab5~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:22.676Z",
+      "bytes": 10703539,
+      "sha256": "966650a541efd136a80769809a93e65feb1aa78776bb6d35e525f321f018fa90",
+      "pages": [
+        "/h-house"
+      ],
+      "alt": [
+        "MASTER BED-4.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_40ae1e7c0bfc4557bcc4377fd3bd7a01.jpg",
+      "mediaId": "0a0f8f_40ae1e7c0bfc4557bcc4377fd3bd7a01~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_40ae1e7c0bfc4557bcc4377fd3bd7a01~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:25.752Z",
+      "bytes": 8440831,
+      "sha256": "eff8e29c8576a5759574292da206201d7264b7d409b3d0847ae54ef53c788bfe",
+      "pages": [
+        "/h-house"
+      ],
+      "alt": [
+        "LIVING AREA -1(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_c7a9a39328214910bd36a34f962501c1.jpg",
+      "mediaId": "0a0f8f_c7a9a39328214910bd36a34f962501c1~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_c7a9a39328214910bd36a34f962501c1~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:28.569Z",
+      "bytes": 9110016,
+      "sha256": "499bc8f46bd0249a827739dc9986399659d497be095c2964317b9e029e502bc3",
+      "pages": [
+        "/h-house"
+      ],
+      "alt": [
+        "MASTER BED ENTRANCE.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_f56aba52fd744598865759c742b726bb.jpg",
+      "mediaId": "0a0f8f_f56aba52fd744598865759c742b726bb~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_f56aba52fd744598865759c742b726bb~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:31.566Z",
+      "bytes": 10493860,
+      "sha256": "b634b8ca915ce089f741e9b30f978b8676e244bf30569cf6a6575d2e7dead92c",
+      "pages": [
+        "/h-house"
+      ],
+      "alt": [
+        "LIVING AREA-2 (1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_b604af5a38844382ad1f91dc17748d0e.jpg",
+      "mediaId": "0a0f8f_b604af5a38844382ad1f91dc17748d0e~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b604af5a38844382ad1f91dc17748d0e~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:34.054Z",
+      "bytes": 7851215,
+      "sha256": "7b0d8dab615c9e511097d244533375edd964473e083cb44e3d07d155a5ae922a",
+      "pages": [
+        "/h-house"
+      ],
+      "alt": [
+        "MASTER BATH -3.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_2d7452e2680d41ec99ecd35d7c15c831.jpg",
+      "mediaId": "0a0f8f_2d7452e2680d41ec99ecd35d7c15c831~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_2d7452e2680d41ec99ecd35d7c15c831~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:35.909Z",
+      "bytes": 6257292,
+      "sha256": "7814edf581a82b7726c5eff25e221a0e2b5925fd4759d819658f1c032bb2ae3b",
+      "pages": [
+        "/h-house"
+      ],
+      "alt": [
+        "POWDER ROOM 1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_1f29836016ee4ddbb46956fadfe37624.jpg",
+      "mediaId": "0a0f8f_1f29836016ee4ddbb46956fadfe37624~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_1f29836016ee4ddbb46956fadfe37624~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:38.875Z",
+      "bytes": 9656985,
+      "sha256": "dafe4321267c887f57e0fbbfdf8dd238fff8f12c035e37ae0b77d875855d8869",
+      "pages": [
+        "/h-house"
+      ],
+      "alt": [
+        "MASTER BATH -1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_088cef18336945758f0479e71e48fa60.jpg",
+      "mediaId": "0a0f8f_088cef18336945758f0479e71e48fa60~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_088cef18336945758f0479e71e48fa60~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:41.163Z",
+      "bytes": 9228508,
+      "sha256": "9e53582024cbd91f152f43349b8666acf06e844e052c7d558577560357bfe02c",
+      "pages": [
+        "/h-house"
+      ],
+      "alt": [
+        "AVNS_Shot9_0573.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_fb19432ea06f49be92ea3afa5e94b435.jpg",
+      "mediaId": "0a0f8f_fb19432ea06f49be92ea3afa5e94b435~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_fb19432ea06f49be92ea3afa5e94b435~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:43.758Z",
+      "bytes": 8457703,
+      "sha256": "9a80560c7575d5c42f3a792bd180db514628c3f31ef1857e4daec5d659fde1fb",
+      "pages": [
+        "/h-house"
+      ],
+      "alt": [
+        "AVNS_Shot22_0913.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_98c0efd35b5a4a9d9ac1160e793e1c16.jpg",
+      "mediaId": "0a0f8f_98c0efd35b5a4a9d9ac1160e793e1c16~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_98c0efd35b5a4a9d9ac1160e793e1c16~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:45.986Z",
+      "bytes": 7795720,
+      "sha256": "1b4fa36b14e1b596f38c2c1d331eaf65b3eb072c84e0ccfc8dd5ecc065233192",
+      "pages": [
+        "/h-house"
+      ],
+      "alt": [
+        "POWDER ROOM 2.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_f95366da4b794ff08c884cf1706bc117.jpg",
+      "mediaId": "0a0f8f_f95366da4b794ff08c884cf1706bc117~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_f95366da4b794ff08c884cf1706bc117~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:49.248Z",
+      "bytes": 15820684,
+      "sha256": "0b1771c27ceb70e4a978f29717bc2444be7067cca4be8665df82847f6cc38318",
+      "pages": [
+        "/h-house"
+      ],
+      "alt": [
+        "OUTDOOR VERANDAH- 1(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_8a45379fae104fc78cecbd3605c3013d.jpg",
+      "mediaId": "0a0f8f_8a45379fae104fc78cecbd3605c3013d~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_8a45379fae104fc78cecbd3605c3013d~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:51.582Z",
+      "bytes": 5570898,
+      "sha256": "6d3cdefcd2ce7762903fef1b58b0ab7a4f42f35eb5c1c6f1cad29f8ea9224e15",
+      "pages": [
+        "/ls-office"
+      ],
+      "alt": [
+        "CABIN 1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_695aa3b4761d47d291165f9ed3dcb8a8.jpg",
+      "mediaId": "0a0f8f_695aa3b4761d47d291165f9ed3dcb8a8~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_695aa3b4761d47d291165f9ed3dcb8a8~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:53.693Z",
+      "bytes": 7762785,
+      "sha256": "4832c8016ee9e87acba6a986df2f7af638d7622780ab6d53bc771a77102de9aa",
+      "pages": [
+        "/ls-office"
+      ],
+      "alt": [
+        "toilet.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_2cc808038eb44c50a0d483c161d3d2db.jpg",
+      "mediaId": "0a0f8f_2cc808038eb44c50a0d483c161d3d2db~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_2cc808038eb44c50a0d483c161d3d2db~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:56.066Z",
+      "bytes": 5410754,
+      "sha256": "e4ccc1f3e97c0fcfd12227d17aa4d9d494712f13030c4d0d123c00dc7f65a904",
+      "pages": [
+        "/ls-office"
+      ],
+      "alt": [
+        "Entrance.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_276a66c705da440ea6a06468c2572357.jpg",
+      "mediaId": "0a0f8f_276a66c705da440ea6a06468c2572357~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_276a66c705da440ea6a06468c2572357~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:16:59.101Z",
+      "bytes": 6817526,
+      "sha256": "0135bff567b4bc4c42b388566d6f3c4936cc489c322fdae4443a5abc1fda0df9",
+      "pages": [
+        "/ls-office"
+      ],
+      "alt": [
+        "meeting 3.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_5c7460d3b9b745cab5f9a6d1ed8ddd76.jpg",
+      "mediaId": "0a0f8f_5c7460d3b9b745cab5f9a6d1ed8ddd76~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_5c7460d3b9b745cab5f9a6d1ed8ddd76~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:01.660Z",
+      "bytes": 7282567,
+      "sha256": "b1fe5accf6738339ac171eac977001b073cb155a135620d0ad3e9171fb7a4a03",
+      "pages": [
+        "/ls-office"
+      ],
+      "alt": [
+        "meeting 1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_e5b94c1277fb44dd9b956ed42ac4de0b.jpg",
+      "mediaId": "0a0f8f_e5b94c1277fb44dd9b956ed42ac4de0b~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_e5b94c1277fb44dd9b956ed42ac4de0b~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:04.453Z",
+      "bytes": 7870192,
+      "sha256": "c0692d1e57732cf19aa9fdc67cd7b2eb20f3bf64d6d659b13aa9dd8cc4cf4a26",
+      "pages": [
+        "/ls-office"
+      ],
+      "alt": [
+        "reception 1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_d08cec21e01d4ddd944a18dceb40d7a4.jpg",
+      "mediaId": "0a0f8f_d08cec21e01d4ddd944a18dceb40d7a4~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_d08cec21e01d4ddd944a18dceb40d7a4~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:06.416Z",
+      "bytes": 4679615,
+      "sha256": "13476b3d0cc17d5a9d6ce36e5095f37ff578efbeefea1540a255371680111608",
+      "pages": [
+        "/ls-office"
+      ],
+      "alt": [
+        "staff area 1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_bcef646b91c2410a9a0fd852e0826c96.jpg",
+      "mediaId": "0a0f8f_bcef646b91c2410a9a0fd852e0826c96~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_bcef646b91c2410a9a0fd852e0826c96~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:10.302Z",
+      "bytes": 18225607,
+      "sha256": "4d7acbf3a7fd3c0a8946894e2e669c3988e17acd090662789a470c569c8cc893",
+      "pages": [
+        "/digital-features",
+        "/l-house"
+      ],
+      "alt": [
+        "DSCF0725.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_fc29c0b7f9dd4166b019c1918f72f992.jpg",
+      "mediaId": "0a0f8f_fc29c0b7f9dd4166b019c1918f72f992~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_fc29c0b7f9dd4166b019c1918f72f992~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:12.483Z",
+      "bytes": 4114795,
+      "sha256": "de672f84770248e04507f57da03ebe865f16ff569dc8b244ecb4419ed8b58ab4",
+      "pages": [
+        "/digital-features",
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0409-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_d8603bc5cec84fcbbfe9724e54ab284a.webp",
+      "mediaId": "0a0f8f_d8603bc5cec84fcbbfe9724e54ab284a~mv2.webp",
+      "source": "https://static.wixstatic.com/media/0a0f8f_d8603bc5cec84fcbbfe9724e54ab284a~mv2.webp",
+      "retrievedAt": "2026-12-20T08:17:13.618Z",
+      "bytes": 222178,
+      "sha256": "8244735dfdc67ce743a82f18ed0ac4f41ab83e2c9afbc2179aa4117ef0d62ab2",
+      "pages": [
+        "/digital-features"
+      ],
+      "alt": [
+        "banner-17.webp"
+      ]
+    },
+    {
+      "file": "0a0f8f_77ba2df252ea41ec81cd0661d2536aa8.jpg",
+      "mediaId": "0a0f8f_77ba2df252ea41ec81cd0661d2536aa8~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_77ba2df252ea41ec81cd0661d2536aa8~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:17.161Z",
+      "bytes": 15647291,
+      "sha256": "87fc9c424882a59aeee66fcc650995fd274dfc0bc240f90f62cec45c341719a9",
+      "pages": [
+        "/digital-features",
+        "/tt-house"
+      ],
+      "alt": [
+        "DSCF8503.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_3d0e6674c27c44b083fd6005d8be247f.jpg",
+      "mediaId": "0a0f8f_3d0e6674c27c44b083fd6005d8be247f~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_3d0e6674c27c44b083fd6005d8be247f~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:19.291Z",
+      "bytes": 6385411,
+      "sha256": "88a186e786ecab119cfff0667b814fe175d45399a836fc634d2e04888d729d61",
+      "pages": [
+        "/digital-features"
+      ],
+      "alt": [
+        "Bar Area 2  compressed.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_1858c254b6254c8dade6036f08bbf9d4.jpg",
+      "mediaId": "0a0f8f_1858c254b6254c8dade6036f08bbf9d4~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_1858c254b6254c8dade6036f08bbf9d4~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:21.921Z",
+      "bytes": 11081063,
+      "sha256": "589e51e946585879211bd95a5b9c8b64e66f8a45c574f6431c233426b89cceaa",
+      "pages": [
+        "/digital-features"
+      ],
+      "alt": [
+        "_SPJ8985-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_0f726589d1ac436492fae32b6bcd0141.jpg",
+      "mediaId": "0a0f8f_0f726589d1ac436492fae32b6bcd0141~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_0f726589d1ac436492fae32b6bcd0141~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:22.478Z",
+      "bytes": 8674,
+      "sha256": "de99596110ec8cf2a781db493297d4b2d08ce945f78501718e4dc0841c306e57",
+      "pages": [
+        "/magzine-features"
+      ],
+      "alt": [
+        "Magzine 1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_e68c76aa39f44323bc365a384fc74145.jpg",
+      "mediaId": "0a0f8f_e68c76aa39f44323bc365a384fc74145~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_e68c76aa39f44323bc365a384fc74145~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:23.069Z",
+      "bytes": 12457,
+      "sha256": "7da8b1644c421d30756e8c2fbb6757b544d28110f036750f117bb2fe41613d1f",
+      "pages": [
+        "/magzine-features"
+      ],
+      "alt": [
+        "Magzine 2.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_47e8ea715b994506bdea508bf9d4d19e.png",
+      "mediaId": "0a0f8f_47e8ea715b994506bdea508bf9d4d19e~mv2.png",
+      "source": "https://static.wixstatic.com/media/0a0f8f_47e8ea715b994506bdea508bf9d4d19e~mv2.png",
+      "retrievedAt": "2026-12-20T08:17:24.338Z",
+      "bytes": 294492,
+      "sha256": "d26922db6cc592f0a696ddefaeb8af6daa69d0968c11c57b8065e728f7c1a84f",
+      "pages": [
+        "/magzine-features"
+      ],
+      "alt": [
+        "Magzine 2_edited.png"
+      ]
+    },
+    {
+      "file": "0a0f8f_c788c5e4b8ae49b9b1aa0bae34605382.jpg",
+      "mediaId": "0a0f8f_c788c5e4b8ae49b9b1aa0bae34605382~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_c788c5e4b8ae49b9b1aa0bae34605382~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:25.020Z",
+      "bytes": 45896,
+      "sha256": "66bd8446b9a9546e34cef07daec78d1d617359e1d061ad8c4a6764fa17d9f83f",
+      "pages": [
+        "/magzine-features"
+      ],
+      "alt": [
+        "59b873ed5549c8c5905b53c6e65982c3.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_ff7036ab59914f6d9475896c15ec5d5e.jpg",
+      "mediaId": "0a0f8f_ff7036ab59914f6d9475896c15ec5d5e~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_ff7036ab59914f6d9475896c15ec5d5e~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:26.363Z",
+      "bytes": 450307,
+      "sha256": "e89c3a504dbec41044e090063e8a4000249fdf938487185695560375552b9cf9",
+      "pages": [
+        "/magzine-features"
+      ],
+      "alt": [
+        "magzine 5_edited_edited_edited_edited.jp"
+      ]
+    },
+    {
+      "file": "0a0f8f_7d7d843f31eb44ab9ffd0939d140f5cf.jpg",
+      "mediaId": "0a0f8f_7d7d843f31eb44ab9ffd0939d140f5cf~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_7d7d843f31eb44ab9ffd0939d140f5cf~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:26.983Z",
+      "bytes": 17387,
+      "sha256": "2f753bb009e9c1b0c46990ca768f63954d9fb1c2a168ce456333e1f7976cf1b9",
+      "pages": [
+        "/magzine-features"
+      ],
+      "alt": [
+        "magzine 6.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_b4dba5f4429e49d29f49c98818842ff7.jpg",
+      "mediaId": "0a0f8f_b4dba5f4429e49d29f49c98818842ff7~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b4dba5f4429e49d29f49c98818842ff7~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:27.563Z",
+      "bytes": 17536,
+      "sha256": "e9f81e1a8b0647242bb0a16381051a551030a3f354eb6ee20d082cbbb159b2ea",
+      "pages": [
+        "/magzine-features"
+      ],
+      "alt": [
+        "magzine 7.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_899a96e51e934a78bda7fd9c3fbd31b4.jpg",
+      "mediaId": "0a0f8f_899a96e51e934a78bda7fd9c3fbd31b4~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_899a96e51e934a78bda7fd9c3fbd31b4~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:28.475Z",
+      "bytes": 303629,
+      "sha256": "c40de743bf85f30c945c7a1b5aeca303299edcaa5456371fc767d4b61c85f626",
+      "pages": [
+        "/magzine-features"
+      ],
+      "alt": [
+        "magzine.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_5667383794a748b4a7e238e471010056.jpg",
+      "mediaId": "0a0f8f_5667383794a748b4a7e238e471010056~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_5667383794a748b4a7e238e471010056~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:32.614Z",
+      "bytes": 16853703,
+      "sha256": "6f85621a2a06627931e0da4143a0e32b5ffc89eac26a1b580492d24c26176daf",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_3780f.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_183ddd9f0bcf40c6a3b9cb2aa8c8eee1.jpg",
+      "mediaId": "0a0f8f_183ddd9f0bcf40c6a3b9cb2aa8c8eee1~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_183ddd9f0bcf40c6a3b9cb2aa8c8eee1~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:35.993Z",
+      "bytes": 20315806,
+      "sha256": "30769eedd01a2f157e8ec1fb488dfd539fe3f35fd0ce03c09df465efe5fcc095",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4000.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_bd6dbf00ce0c4028b4867da7ec0b1182.jpg",
+      "mediaId": "0a0f8f_bd6dbf00ce0c4028b4867da7ec0b1182~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_bd6dbf00ce0c4028b4867da7ec0b1182~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:39.870Z",
+      "bytes": 17491950,
+      "sha256": "5090d4cf03d6a44c93d3f3a6c9f7edb595a7d13b9f79cb2afae3f07151fdc861",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_3986.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_af9279b8656448cf852bf0224738fe1b.jpg",
+      "mediaId": "0a0f8f_af9279b8656448cf852bf0224738fe1b~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_af9279b8656448cf852bf0224738fe1b~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:42.914Z",
+      "bytes": 14597053,
+      "sha256": "8e33402ccc6b9a736b0fdbd285b635e34daa36d9e2dd94544ccfaae02947a10d",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4542.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_8d03a44b6a594d1d90ca6fd896e84ab1.jpg",
+      "mediaId": "0a0f8f_8d03a44b6a594d1d90ca6fd896e84ab1~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_8d03a44b6a594d1d90ca6fd896e84ab1~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:45.890Z",
+      "bytes": 15870425,
+      "sha256": "62580777315b490e0c0d9d583efc8f561ef9cf24a3751face4cd4564189f57c7",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4082.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_717d826e143b4db1a0d61158a27b30c4.jpg",
+      "mediaId": "0a0f8f_717d826e143b4db1a0d61158a27b30c4~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_717d826e143b4db1a0d61158a27b30c4~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:49.695Z",
+      "bytes": 18523976,
+      "sha256": "4f2596ce77cad60a4e2911366e5d1893ad573275cc3c9ae8b6cb6d434c253e6a",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4371.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_4e325f5cf8374fe69cbc65f0505fa924.jpg",
+      "mediaId": "0a0f8f_4e325f5cf8374fe69cbc65f0505fa924~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_4e325f5cf8374fe69cbc65f0505fa924~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:52.804Z",
+      "bytes": 13769144,
+      "sha256": "540c5381e6a92a5c4f479ff27a11c5f11a88082dd47a094ceb14de23ac751c35",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_3893.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_237a373cbbc347a48fc78a8a3f9dd81b.jpg",
+      "mediaId": "0a0f8f_237a373cbbc347a48fc78a8a3f9dd81b~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_237a373cbbc347a48fc78a8a3f9dd81b~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:17:56.510Z",
+      "bytes": 14940504,
+      "sha256": "2f9c784391d48ea8e62b3cb7a9f32974c50e38a648c9bba121e6b8da39e32a46",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_3860.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_b18129e21fe342d2a9a0563b154f9544.jpg",
+      "mediaId": "0a0f8f_b18129e21fe342d2a9a0563b154f9544~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b18129e21fe342d2a9a0563b154f9544~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:00.242Z",
+      "bytes": 19148189,
+      "sha256": "b06477e5d5104ff0449575b04d5bc58539a4f7d948f2ff127b637184f21dc8b6",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4294.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_5f65d3c6de8845e9a0e50a7ecf4b6699.jpg",
+      "mediaId": "0a0f8f_5f65d3c6de8845e9a0e50a7ecf4b6699~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_5f65d3c6de8845e9a0e50a7ecf4b6699~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:04.209Z",
+      "bytes": 19711576,
+      "sha256": "0250ab148608e275219c7ab698ba8b3ae771b05cd76a80d139f767acbc8f1a5e",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4360.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_f3fbc52237d845d89135219545ff9e5c.jpg",
+      "mediaId": "0a0f8f_f3fbc52237d845d89135219545ff9e5c~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_f3fbc52237d845d89135219545ff9e5c~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:07.331Z",
+      "bytes": 17314249,
+      "sha256": "5714e3e2781627bdd09949b00e11cfe80f2562a6ca401fa070f992698293bcd5",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4435.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_1afb237087d841a8890185fe0e45f5fc.jpg",
+      "mediaId": "0a0f8f_1afb237087d841a8890185fe0e45f5fc~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_1afb237087d841a8890185fe0e45f5fc~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:10.871Z",
+      "bytes": 18286119,
+      "sha256": "7f93b90daf1a12bd7bc311df1e5e6a5f8f30096a8a84fb6c7cd68df2a6485ba5",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4456.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_4018d3cc9a114b4da22034eb1d0829ee.jpg",
+      "mediaId": "0a0f8f_4018d3cc9a114b4da22034eb1d0829ee~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_4018d3cc9a114b4da22034eb1d0829ee~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:14.897Z",
+      "bytes": 18985085,
+      "sha256": "de00c48080d5cd330b17564696d7df60b5874b01fd7b44ad4acfcd6dcd56c414",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4407.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_dbd4e7b20da04202a8c2ab6e83263e81.jpg",
+      "mediaId": "0a0f8f_dbd4e7b20da04202a8c2ab6e83263e81~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_dbd4e7b20da04202a8c2ab6e83263e81~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:18.712Z",
+      "bytes": 17676239,
+      "sha256": "b52ea04db6e70c562729ffac16a62771a0a150ff901e655a3121702624f2ceee",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4495.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_79a420f750cd44afafd500db09656bfa.jpg",
+      "mediaId": "0a0f8f_79a420f750cd44afafd500db09656bfa~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_79a420f750cd44afafd500db09656bfa~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:23.132Z",
+      "bytes": 22681950,
+      "sha256": "fb79515da44588478dce59e11c4c73cad09e6b58a3e7797a9cd676e13298633d",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4486 1 2.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_9066574cc0ee495ea27c0eb9f9d0d7a5.jpg",
+      "mediaId": "0a0f8f_9066574cc0ee495ea27c0eb9f9d0d7a5~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_9066574cc0ee495ea27c0eb9f9d0d7a5~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:26.809Z",
+      "bytes": 16089921,
+      "sha256": "587b270874ab8e93be56cadde8f13a7033a811fc5a97be309a2dc0fbcc673cd2",
+      "pages": [
+        "/juhu"
+      ],
+      "alt": [
+        "_ZC_4520.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_5bf47f35389b44948d2865c15647af89.jpg",
+      "mediaId": "0a0f8f_5bf47f35389b44948d2865c15647af89~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_5bf47f35389b44948d2865c15647af89~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:29.223Z",
+      "bytes": 11957715,
+      "sha256": "01ba72938e64da56ecc595e9c9b14d3c62c86e354742454b62c926da2623c069",
+      "pages": [
+        "/v-house"
+      ],
+      "alt": [
+        "_SPJ8689-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_d614097556be400884bc9b7da76b7f04.jpg",
+      "mediaId": "0a0f8f_d614097556be400884bc9b7da76b7f04~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_d614097556be400884bc9b7da76b7f04~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:32.017Z",
+      "bytes": 9086877,
+      "sha256": "eb0cafa5fb5066f4b21db28984803a39bc01edc34b65d54bcc6411df27c4f2f8",
+      "pages": [
+        "/v-house"
+      ],
+      "alt": [
+        "_SPJ8481-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_5848c3e4530b433f9348dd4c9315dacd.jpg",
+      "mediaId": "0a0f8f_5848c3e4530b433f9348dd4c9315dacd~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_5848c3e4530b433f9348dd4c9315dacd~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:34.444Z",
+      "bytes": 11081063,
+      "sha256": "589e51e946585879211bd95a5b9c8b64e66f8a45c574f6431c233426b89cceaa",
+      "pages": [
+        "/v-house"
+      ],
+      "alt": [
+        "_SPJ8985-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_61ba1b875d9c4591b507ee6dc8d64218.jpg",
+      "mediaId": "0a0f8f_61ba1b875d9c4591b507ee6dc8d64218~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_61ba1b875d9c4591b507ee6dc8d64218~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:37.615Z",
+      "bytes": 10803725,
+      "sha256": "513a5de46f32e1734cfb38926df4acd3006e9dd4e5bf008138784ac119411b7f",
+      "pages": [
+        "/v-house"
+      ],
+      "alt": [
+        "_SPJ8864-Edited (1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_b0f6839dcb7c48439839e75e868bfdac.jpg",
+      "mediaId": "0a0f8f_b0f6839dcb7c48439839e75e868bfdac~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b0f6839dcb7c48439839e75e868bfdac~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:38.268Z",
+      "bytes": 137651,
+      "sha256": "53dcaf173d4dee68e0ba828cb931bc100af0a5ffde84d5910c80ea60a06c9707",
+      "pages": [
+        "/v-house"
+      ],
+      "alt": [
+        "IMG-20200331-WA0011.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_37410ec10f7a4bc5a1af3392551e5aeb.jpg",
+      "mediaId": "0a0f8f_37410ec10f7a4bc5a1af3392551e5aeb~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_37410ec10f7a4bc5a1af3392551e5aeb~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:38.846Z",
+      "bytes": 94481,
+      "sha256": "93c11cba151d1bf704c02622ae8c08ca5c8d25ef98c5c2c0be383215ad9470a5",
+      "pages": [
+        "/v-house"
+      ],
+      "alt": [
+        "IMG-20200331-WA0006.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_d771f93d54ff4c94be7de567138c0d6f.jpg",
+      "mediaId": "0a0f8f_d771f93d54ff4c94be7de567138c0d6f~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_d771f93d54ff4c94be7de567138c0d6f~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:39.438Z",
+      "bytes": 105312,
+      "sha256": "cf5e1d157c90ec36defda529b910b0def1648454e9bef13d6003960b09cfd848",
+      "pages": [
+        "/v-house"
+      ],
+      "alt": [
+        "IMG-20200331-WA0013.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_118fd492d8884b6c932f6837bed5c4fc.jpg",
+      "mediaId": "0a0f8f_118fd492d8884b6c932f6837bed5c4fc~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_118fd492d8884b6c932f6837bed5c4fc~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:42.040Z",
+      "bytes": 9953497,
+      "sha256": "ba98603d6ed73c8d6e460961d747fb87594aa3c8d21aed01ed8783661ed0c3fd",
+      "pages": [
+        "/v-house"
+      ],
+      "alt": [
+        "_SPJ8313-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_e4e98e1510eb44a7807adc9dca5dd621.jpg",
+      "mediaId": "0a0f8f_e4e98e1510eb44a7807adc9dca5dd621~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_e4e98e1510eb44a7807adc9dca5dd621~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:45.857Z",
+      "bytes": 20503472,
+      "sha256": "4657d6a452e7f6879904de934f544f435766abe2a3e55eb03bf367786755fc71",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Formal Living 1 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_a096f477708a4d4f96efaeb134f1492d.jpg",
+      "mediaId": "0a0f8f_a096f477708a4d4f96efaeb134f1492d~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_a096f477708a4d4f96efaeb134f1492d~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:50.308Z",
+      "bytes": 19421423,
+      "sha256": "2e81f6dc090ff165bd075d4aa22658b9364743ee11f153ba5a518c0c21083472",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Formal Living 3 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_3a62b62d100f4e838032c87bd42c59a5.jpg",
+      "mediaId": "0a0f8f_3a62b62d100f4e838032c87bd42c59a5~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_3a62b62d100f4e838032c87bd42c59a5~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:54.643Z",
+      "bytes": 24786423,
+      "sha256": "1d6dc4dec21cef8c030e7dcbb08066335ce06eb9796d25710c7e2eb1332fe19f",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Entrance 2 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_2352b046ca61425e9820bc7ecdb7e2ae.jpg",
+      "mediaId": "0a0f8f_2352b046ca61425e9820bc7ecdb7e2ae~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_2352b046ca61425e9820bc7ecdb7e2ae~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:18:58.896Z",
+      "bytes": 18442468,
+      "sha256": "d79c578a817e81c723ed26f33222bd132a7e38788515fcdb116a2c3edd7ce2a2",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Foyer 1 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_9e6f4e37682e42b4b0d2aeb840a0ffa6.jpg",
+      "mediaId": "0a0f8f_9e6f4e37682e42b4b0d2aeb840a0ffa6~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_9e6f4e37682e42b4b0d2aeb840a0ffa6~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:02.712Z",
+      "bytes": 19295027,
+      "sha256": "641e7f137d0cc7020eb8e07fa8f95a1c4ff414a4f02ea00628a673ce0a90b7a1",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Informal Living 2 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_9d0542c308c646278f32d0e35356f592.jpg",
+      "mediaId": "0a0f8f_9d0542c308c646278f32d0e35356f592~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_9d0542c308c646278f32d0e35356f592~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:05.779Z",
+      "bytes": 17856747,
+      "sha256": "e7855f9f4edb460f0384e135e638d89f185ff7d7e93d52f67d9b23d03294d79c",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Foyer 2 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_3482913f2c8d4fd38c938d2bab1a9a90.jpg",
+      "mediaId": "0a0f8f_3482913f2c8d4fd38c938d2bab1a9a90~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_3482913f2c8d4fd38c938d2bab1a9a90~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:08.872Z",
+      "bytes": 15806234,
+      "sha256": "481d1e96cd2499b849271a56bf70a1d8b4c20f5f9daf7b584a18973ec357df36",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Staircase 2 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_4273115960a340d385e6e6afeb565924.jpg",
+      "mediaId": "0a0f8f_4273115960a340d385e6e6afeb565924~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_4273115960a340d385e6e6afeb565924~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:12.581Z",
+      "bytes": 18806363,
+      "sha256": "8eda12d98b7c58fb8d41d23f00c1c8ff8f06481e115829e4e747bd6d2fb93800",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Formal Living 6 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_6bba75d2c2634afeae4ae619ba22ae4e.jpg",
+      "mediaId": "0a0f8f_6bba75d2c2634afeae4ae619ba22ae4e~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_6bba75d2c2634afeae4ae619ba22ae4e~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:17.057Z",
+      "bytes": 25672417,
+      "sha256": "1e50bce60eef80fa350bd4e05c01351b64b59379f096fc4ff7c9737b25ac0d25",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Staircase 1 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_1c0e0bfe50a44a0f912d31538d65fe09.jpg",
+      "mediaId": "0a0f8f_1c0e0bfe50a44a0f912d31538d65fe09~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_1c0e0bfe50a44a0f912d31538d65fe09~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:20.606Z",
+      "bytes": 18226627,
+      "sha256": "c5fbb4068653e54df32712f5b697721dbe0a0fef30492fa32cdebf7fe17d3038",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Staircase 3.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_79dbcaa10f0e4840840c026aa4370939.jpg",
+      "mediaId": "0a0f8f_79dbcaa10f0e4840840c026aa4370939~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_79dbcaa10f0e4840840c026aa4370939~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:23.679Z",
+      "bytes": 17993818,
+      "sha256": "0b1bc851472770a76c56a1817462e727629e2788d9d9a0529e6ad3b6b7802da3",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Bar Area 1 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_b80e8942e38f473bb7ebb5b296df7fad.jpg",
+      "mediaId": "0a0f8f_b80e8942e38f473bb7ebb5b296df7fad~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b80e8942e38f473bb7ebb5b296df7fad~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:27.954Z",
+      "bytes": 19914978,
+      "sha256": "b64bb3a08c716bcdfaf2b7ab7404e881e2cc186f40c5fd2177c87ea17aaa1b3d",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Younger Son Bedroom - 1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_219a9b7cd8374677b0b39c1878404c09.jpg",
+      "mediaId": "0a0f8f_219a9b7cd8374677b0b39c1878404c09~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_219a9b7cd8374677b0b39c1878404c09~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:31.279Z",
+      "bytes": 22710753,
+      "sha256": "6b8e8886c99dfc1ce9e382b1c63f52baa3ad511be2112b93a6cf1608f50fc0b7",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Younger Son Bedroom - 2.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_72fb321dc4934cac8d9aad38a54e522b.jpg",
+      "mediaId": "0a0f8f_72fb321dc4934cac8d9aad38a54e522b~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_72fb321dc4934cac8d9aad38a54e522b~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:34.977Z",
+      "bytes": 20317090,
+      "sha256": "428eb57016f271ff2b19c8dcc3e853361e79335fe2d831110491eaf6ec7bf615",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Younger Son Bedroom 5 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_a2bbed89a65a4ecdb9fbbb8e297d3b29.jpg",
+      "mediaId": "0a0f8f_a2bbed89a65a4ecdb9fbbb8e297d3b29~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_a2bbed89a65a4ecdb9fbbb8e297d3b29~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:38.834Z",
+      "bytes": 22621417,
+      "sha256": "c7b0128abf0c0f075cb41895ed7afd383808601ef57fcaa2162d89b9f7855f21",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Master Bedroom 2 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_75621e0f5c414573825a2028432828e3.jpg",
+      "mediaId": "0a0f8f_75621e0f5c414573825a2028432828e3~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_75621e0f5c414573825a2028432828e3~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:41.949Z",
+      "bytes": 14294570,
+      "sha256": "01cb76c7bb2d8aa1ab153d180ccdd71129c36c58f858f14d3b9512ff151a615b",
+      "pages": [
+        "/a-house"
+      ],
+      "alt": [
+        "Younger Son Bedroom 4 .jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_fcc42cf67bfd4f92b61d207b2f2e76ef.jpg",
+      "mediaId": "0a0f8f_fcc42cf67bfd4f92b61d207b2f2e76ef~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_fcc42cf67bfd4f92b61d207b2f2e76ef~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:46.026Z",
+      "bytes": 18311878,
+      "sha256": "2ade8589c5d07ee96ff0c96fd94857bb205775a1008120428bf1ed3762874261",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0710-Edited(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_a5fe5fe33e1041ce8c1ad4e4cd26915f.jpg",
+      "mediaId": "0a0f8f_a5fe5fe33e1041ce8c1ad4e4cd26915f~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_a5fe5fe33e1041ce8c1ad4e4cd26915f~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:48.200Z",
+      "bytes": 3800419,
+      "sha256": "3e673e308c37b6120b6530eba704c4c6c9acfb209c174fbf2c9f4274f001be57",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0455-Edited(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_91a456a08642448b9cc095d456567053.jpg",
+      "mediaId": "0a0f8f_91a456a08642448b9cc095d456567053~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_91a456a08642448b9cc095d456567053~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:53.088Z",
+      "bytes": 24850721,
+      "sha256": "46719c5c1ae24a61a8069b379450cf1a246ebc611266b99f1c121a61058c822b",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0783-Edited(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_c3325720c5d342fba9fa2193b3b4fcb3.jpg",
+      "mediaId": "0a0f8f_c3325720c5d342fba9fa2193b3b4fcb3~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_c3325720c5d342fba9fa2193b3b4fcb3~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:56.323Z",
+      "bytes": 20808455,
+      "sha256": "044970efc08faab0fc95ef941b10c16e06638aa3886ecad471343d9dae0bf19e",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0400-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_20b49d7b8ed54a18aa3308c6dd9196fd.jpg",
+      "mediaId": "0a0f8f_20b49d7b8ed54a18aa3308c6dd9196fd~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_20b49d7b8ed54a18aa3308c6dd9196fd~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:19:59.886Z",
+      "bytes": 17053094,
+      "sha256": "2518212e14995faae8e35465f75e0d5a674d0ad75d24ff5f45c872b47cfac018",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0690-Edited(1) (1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_77282a8669b94c29bb16e5b2be9998e1.jpg",
+      "mediaId": "0a0f8f_77282a8669b94c29bb16e5b2be9998e1~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_77282a8669b94c29bb16e5b2be9998e1~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:03.803Z",
+      "bytes": 24224074,
+      "sha256": "e7759b61c7df94ded403b96d5f5e267916f4530141e2e5b0e4910ef69eb3d26e",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0534-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_25134d7a14f3476d80beaaca3dae1dd8.jpg",
+      "mediaId": "0a0f8f_25134d7a14f3476d80beaaca3dae1dd8~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_25134d7a14f3476d80beaaca3dae1dd8~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:07.599Z",
+      "bytes": 17886132,
+      "sha256": "0fff80edcb9823733d2b1a42ed9a50abeeb951b0487eaa7e1cb6e2031cded368",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0481-Edited(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_b9eabd412a18453ca51bd9b4e5e8c962.jpg",
+      "mediaId": "0a0f8f_b9eabd412a18453ca51bd9b4e5e8c962~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b9eabd412a18453ca51bd9b4e5e8c962~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:11.414Z",
+      "bytes": 20009433,
+      "sha256": "08df00e69c194e0c242a0b68063e9a8bfced1fb9c92a7cc6afe479776ec7b642",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0564-Edited(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_8ca9f30b637b4c2b8b6deaaee117ed8a.jpg",
+      "mediaId": "0a0f8f_8ca9f30b637b4c2b8b6deaaee117ed8a~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_8ca9f30b637b4c2b8b6deaaee117ed8a~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:15.713Z",
+      "bytes": 24404717,
+      "sha256": "bc6793a727a29b42004817991f6fe534070d5cfa58f35e4638e1e49fdb8801fa",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0615-Edited(1) (1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_a6e2573ff89e4f6388222aa903ca942c.jpg",
+      "mediaId": "0a0f8f_a6e2573ff89e4f6388222aa903ca942c~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_a6e2573ff89e4f6388222aa903ca942c~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:20.050Z",
+      "bytes": 23875044,
+      "sha256": "f8fd894dd18eef90d4cd32542f8e059ef0e4c0394f05469cf672bbbd707fdcfc",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0672-Edited(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_582623024be94555afbc8357bc22711e.jpg",
+      "mediaId": "0a0f8f_582623024be94555afbc8357bc22711e~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_582623024be94555afbc8357bc22711e~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:23.784Z",
+      "bytes": 22416488,
+      "sha256": "01d79df56d6de5810b2dc7841c3dbae9b13dce6aa9b584a4d4949a89727e5550",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0652-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_4e29341a29784adeb93a6c2b35ae29a1.jpg",
+      "mediaId": "0a0f8f_4e29341a29784adeb93a6c2b35ae29a1~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_4e29341a29784adeb93a6c2b35ae29a1~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:27.808Z",
+      "bytes": 24658487,
+      "sha256": "f4b1ff4352c8648661e938dc8f945f8ab97d847ae71858d11cbba32cf30f4c8d",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0790-Edited(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_144ce5610f9b4f5db38a54519677ac50.jpg",
+      "mediaId": "0a0f8f_144ce5610f9b4f5db38a54519677ac50~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_144ce5610f9b4f5db38a54519677ac50~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:30.939Z",
+      "bytes": 19676543,
+      "sha256": "037e6adb3f6c485dc20a478baed7f6814c978c8ca3bf6edb26a6a615fad92dab",
+      "pages": [
+        "/k-house"
+      ],
+      "alt": [
+        "_SP_0727-Edited(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_4d37d424acd846d4b16902f63bf46a7c.jpg",
+      "mediaId": "0a0f8f_4d37d424acd846d4b16902f63bf46a7c~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_4d37d424acd846d4b16902f63bf46a7c~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:35.164Z",
+      "bytes": 19097769,
+      "sha256": "699eb65ad771bae8a9b17b6a6417494fb2dbf93a5a2e6662fe708cb6873a1493",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_efc4597abb244061b5032fdd624d2165.jpg",
+      "mediaId": "0a0f8f_efc4597abb244061b5032fdd624d2165~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_efc4597abb244061b5032fdd624d2165~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:38.994Z",
+      "bytes": 15858032,
+      "sha256": "ebea7348ec2bb13e2b27343e706ace0ec607f2ec3042836e43007bc59926552f",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "8(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_0ce35e3dfd9f49e3a0c701a092b1f5a1.jpg",
+      "mediaId": "0a0f8f_0ce35e3dfd9f49e3a0c701a092b1f5a1~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_0ce35e3dfd9f49e3a0c701a092b1f5a1~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:43.370Z",
+      "bytes": 18747976,
+      "sha256": "bae660dcc9ca9cd2bcb976dbd3fe7620b937e15aca7db05a2148442ddb0c3764",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "7.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_8d2a497c57f244899efc6517dd043077.jpg",
+      "mediaId": "0a0f8f_8d2a497c57f244899efc6517dd043077~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_8d2a497c57f244899efc6517dd043077~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:48.001Z",
+      "bytes": 22748864,
+      "sha256": "ce5f47459dd6da63fe006dd872c853fc9a0d8d5a2ccad34961419dad74eb51c3",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "6.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_dde5278bf0b54c55ba7f38202b379a51.jpg",
+      "mediaId": "0a0f8f_dde5278bf0b54c55ba7f38202b379a51~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_dde5278bf0b54c55ba7f38202b379a51~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:51.177Z",
+      "bytes": 16626208,
+      "sha256": "62a52692414c9569b86e0c8bda4de66d53f29eb91f4b9212806186947981fa5c",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "15(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_0847e8c790a94ff6bcfbd82eadd57b2a.jpg",
+      "mediaId": "0a0f8f_0847e8c790a94ff6bcfbd82eadd57b2a~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_0847e8c790a94ff6bcfbd82eadd57b2a~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:54.286Z",
+      "bytes": 17393795,
+      "sha256": "6167dc242f715b7e870aebf998a4e738a64ca2e2ae10526fdc50fc5ba6949b62",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "13.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_1d6f280625d14501a9c93facab2c73a8.jpg",
+      "mediaId": "0a0f8f_1d6f280625d14501a9c93facab2c73a8~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_1d6f280625d14501a9c93facab2c73a8~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:20:58.366Z",
+      "bytes": 25739704,
+      "sha256": "cb9cd6ee49bbc1eff88cbe8d97e4ccee5565227c7b2d5637cea93ffe7893f8a0",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "12.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_11ef53e0ef374a86baccdc167fcad501.jpg",
+      "mediaId": "0a0f8f_11ef53e0ef374a86baccdc167fcad501~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_11ef53e0ef374a86baccdc167fcad501~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:02.146Z",
+      "bytes": 16422604,
+      "sha256": "3cf637e7eee8253b2d750bb937bd0d14342abced082b4fc579380928b5c755bf",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "9.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_ff8399cdaf49423e91d1fded98eea1a7.jpg",
+      "mediaId": "0a0f8f_ff8399cdaf49423e91d1fded98eea1a7~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_ff8399cdaf49423e91d1fded98eea1a7~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:06.228Z",
+      "bytes": 17678165,
+      "sha256": "7ed50d621b9d8c5c53225f9fbc342d3792bfc3a69e6235d6ab736a3a6fa9513b",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "4.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_50c279fa409c44838ada301cbdc59906.jpg",
+      "mediaId": "0a0f8f_50c279fa409c44838ada301cbdc59906~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_50c279fa409c44838ada301cbdc59906~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:09.748Z",
+      "bytes": 16626976,
+      "sha256": "d72e40de8c2417bcf871fa643a0fa6d72ad395050244a200b90b9cb00a3c2d7a",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "10(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_4fda304b6de24bd4b5704136ae660c37.jpg",
+      "mediaId": "0a0f8f_4fda304b6de24bd4b5704136ae660c37~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_4fda304b6de24bd4b5704136ae660c37~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:13.375Z",
+      "bytes": 13213142,
+      "sha256": "1999a766dfa9e656849cabce98ccae16beef82ee074c11873f0aadd998a75ccd",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "14.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_7cdb9666b92445778487b85a2b130729.jpg",
+      "mediaId": "0a0f8f_7cdb9666b92445778487b85a2b130729~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_7cdb9666b92445778487b85a2b130729~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:16.666Z",
+      "bytes": 14990125,
+      "sha256": "32acbac8f8f01cee3bcd29dfa4d7750829e100acbb07dfc8a6a13aac9cbdf743",
+      "pages": [
+        "/m-house"
+      ],
+      "alt": [
+        "3.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_47f1e7b364234b619591e6ce737967bf.jpg",
+      "mediaId": "0a0f8f_47f1e7b364234b619591e6ce737967bf~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_47f1e7b364234b619591e6ce737967bf~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:19.987Z",
+      "bytes": 17704051,
+      "sha256": "1475c109f5fcae6464c6e11f2e83807caabd50fa4e259776692dc1ddb3a8c539",
+      "pages": [
+        "/l-house"
+      ],
+      "alt": [
+        "DSCF9020.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_917b625b4d1a4abca576017660c130ed.jpg",
+      "mediaId": "0a0f8f_917b625b4d1a4abca576017660c130ed~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_917b625b4d1a4abca576017660c130ed~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:23.625Z",
+      "bytes": 17857246,
+      "sha256": "6762a26e7ac40764d02ff96085eef3ee31081646d22d805ad3f8b247d3d7bda1",
+      "pages": [
+        "/l-house"
+      ],
+      "alt": [
+        "DSCF0641.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_a4dff701b29f49dcbbadba3bf77d8cad.jpg",
+      "mediaId": "0a0f8f_a4dff701b29f49dcbbadba3bf77d8cad~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_a4dff701b29f49dcbbadba3bf77d8cad~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:27.412Z",
+      "bytes": 16513825,
+      "sha256": "d79cbb6f9e0bcaffcc7534039c00d86d1a0b6d1698aac8076c4e1698639108a8",
+      "pages": [
+        "/l-house"
+      ],
+      "alt": [
+        "DSCF0797.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_9e3b17bacbae4120856a1fe46488ef4c.jpg",
+      "mediaId": "0a0f8f_9e3b17bacbae4120856a1fe46488ef4c~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_9e3b17bacbae4120856a1fe46488ef4c~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:30.434Z",
+      "bytes": 12250374,
+      "sha256": "18431879ce66847182e23dcc3aa8d758539580c3cfc2810209b98d08051d4a33",
+      "pages": [
+        "/l-house"
+      ],
+      "alt": [
+        "DSCF0984-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_2a5f2cf64de54bbabe763b7a818863d7.jpg",
+      "mediaId": "0a0f8f_2a5f2cf64de54bbabe763b7a818863d7~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_2a5f2cf64de54bbabe763b7a818863d7~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:33.435Z",
+      "bytes": 14409578,
+      "sha256": "785cddf87313bd2d921e3193a33c4aaecbbd34f143516a78fd34851057d55330",
+      "pages": [
+        "/l-house"
+      ],
+      "alt": [
+        "DSCF0547-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_acac6e13b523473c9d3cf0997da8e2d2.jpg",
+      "mediaId": "0a0f8f_acac6e13b523473c9d3cf0997da8e2d2~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_acac6e13b523473c9d3cf0997da8e2d2~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:36.539Z",
+      "bytes": 14598019,
+      "sha256": "7927e27324f0f77cdcd922f1a9e5d796e0b4bfe829dd3bf26499c9d791e5ff47",
+      "pages": [
+        "/l-house"
+      ],
+      "alt": [
+        "DSCF9023.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_98dc78ded6414ef88f0b07583780f12d.jpg",
+      "mediaId": "0a0f8f_98dc78ded6414ef88f0b07583780f12d~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_98dc78ded6414ef88f0b07583780f12d~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:39.756Z",
+      "bytes": 11414586,
+      "sha256": "940d549f4b204efc77a196a98078b064ef4d7cf77820e59da27075a60dbb3cfe",
+      "pages": [
+        "/l-house"
+      ],
+      "alt": [
+        "Copy of DSCF0562-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_51e3972572954853ae0efbc471a59681.jpg",
+      "mediaId": "0a0f8f_51e3972572954853ae0efbc471a59681~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_51e3972572954853ae0efbc471a59681~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:43.574Z",
+      "bytes": 14194819,
+      "sha256": "4a9ab9bde13ea4a7ff7fccc4b0c924488c9cb7a725fc3974d62333869570dbe2",
+      "pages": [
+        "/l-house"
+      ],
+      "alt": [
+        "DSCF0599-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_f6e63ac1164f4a2abd169e7708a70144.jpg",
+      "mediaId": "0a0f8f_f6e63ac1164f4a2abd169e7708a70144~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_f6e63ac1164f4a2abd169e7708a70144~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:47.084Z",
+      "bytes": 16542292,
+      "sha256": "0a43085c53d2d238e70ab963c91dcd1f0de414b1ab42f075329e40c9e2752052",
+      "pages": [
+        "/l-house"
+      ],
+      "alt": [
+        "DSCF0616-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_1ea6a1777f374008801b0229d2a3316a.jpg",
+      "mediaId": "0a0f8f_1ea6a1777f374008801b0229d2a3316a~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_1ea6a1777f374008801b0229d2a3316a~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:49.400Z",
+      "bytes": 15789271,
+      "sha256": "57fedafe053420daff60f6a494a5056027bf6ccb20498ca3f5d3ac71dd13ac46",
+      "pages": [
+        "/l-house"
+      ],
+      "alt": [
+        "DSCF0939.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_ef5b3a4d2a254a3383e474566fe1b2da.jpg",
+      "mediaId": "0a0f8f_ef5b3a4d2a254a3383e474566fe1b2da~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_ef5b3a4d2a254a3383e474566fe1b2da~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:52.148Z",
+      "bytes": 11823192,
+      "sha256": "a5d3166af0ba301f9805a3f69f99bfc18d62e529f140fdc2fee84c35cffdf9d6",
+      "pages": [
+        "/l-house"
+      ],
+      "alt": [
+        "Photo 09-12-21, 11 27 21(1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_8df143166f1544f8acfb42e6bd18ca95.jpg",
+      "mediaId": "0a0f8f_8df143166f1544f8acfb42e6bd18ca95~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_8df143166f1544f8acfb42e6bd18ca95~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:53.359Z",
+      "bytes": 566047,
+      "sha256": "18a235604b991a7aa56718b873b327813a61d4bf15970ba9a199091cc8e028f2",
+      "pages": [
+        "/avn-house"
+      ],
+      "alt": [
+        "_SP_7344-Edited copy-2.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_a72b3ca291514808936726a33782fab2.jpg",
+      "mediaId": "0a0f8f_a72b3ca291514808936726a33782fab2~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_a72b3ca291514808936726a33782fab2~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:56.303Z",
+      "bytes": 7931693,
+      "sha256": "f1caf98769b65cb796eab471f2804574d5ca442d511de64583065fa6b3570509",
+      "pages": [
+        "/avn-house"
+      ],
+      "alt": [
+        "_SP_5805-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_f1505cd5e2e046e2833739c291bd16a0.jpg",
+      "mediaId": "0a0f8f_f1505cd5e2e046e2833739c291bd16a0~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_f1505cd5e2e046e2833739c291bd16a0~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:21:58.403Z",
+      "bytes": 7190214,
+      "sha256": "8aeffccb8356da499969949b81f790e6fad5a2a0266ba8a5dbe3fef4695a3ff9",
+      "pages": [
+        "/avn-house"
+      ],
+      "alt": [
+        "_SP_6913-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_ca23e90ab8a14caea3e6fd7f37640ff4.jpg",
+      "mediaId": "0a0f8f_ca23e90ab8a14caea3e6fd7f37640ff4~mv2.jpeg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_ca23e90ab8a14caea3e6fd7f37640ff4~mv2.jpeg",
+      "retrievedAt": "2026-12-20T08:21:59.098Z",
+      "bytes": 279440,
+      "sha256": "b85127c3f897cbd81c82b94deed4e18146f1d86098a5e768183309364b9f3f0a",
+      "pages": [
+        "/avn-house"
+      ],
+      "alt": [
+        "image2 (1).jpeg"
+      ]
+    },
+    {
+      "file": "0a0f8f_b33f7d91257b4e22ba74083bf7114fe0.jpg",
+      "mediaId": "0a0f8f_b33f7d91257b4e22ba74083bf7114fe0~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b33f7d91257b4e22ba74083bf7114fe0~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:00.663Z",
+      "bytes": 5236440,
+      "sha256": "884194560a04f188f5d729d03646a5dc403fcf0f5576e6787c66122cccd7c70d",
+      "pages": [
+        "/avn-house"
+      ],
+      "alt": [
+        "_SP_5672-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_f9b46e1858114ba681d8572bb3b03036.jpg",
+      "mediaId": "0a0f8f_f9b46e1858114ba681d8572bb3b03036~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_f9b46e1858114ba681d8572bb3b03036~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:03.143Z",
+      "bytes": 6313553,
+      "sha256": "5f8a6912c2f8a0cd79712e33b97bfaa48befb7700c75df61c997db264f6876dc",
+      "pages": [
+        "/avn-house"
+      ],
+      "alt": [
+        "_SP_6773-Edited1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_918c12cbbed44027a149f9e742cbf194.jpg",
+      "mediaId": "0a0f8f_918c12cbbed44027a149f9e742cbf194~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_918c12cbbed44027a149f9e742cbf194~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:05.920Z",
+      "bytes": 8239124,
+      "sha256": "36f550a31becc31c857e4fe413ac5b4960ea508a7dbd1d7c20052a1a2f2f59dc",
+      "pages": [
+        "/avn-house"
+      ],
+      "alt": [
+        "_SP_7170-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_5f28229de1eb4408b0265018ca0d7eb5.jpg",
+      "mediaId": "0a0f8f_5f28229de1eb4408b0265018ca0d7eb5~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_5f28229de1eb4408b0265018ca0d7eb5~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:07.854Z",
+      "bytes": 3714536,
+      "sha256": "b12a16bb8ea9a083226253e3e7ede1a4860f21697eadf99ad16377e1e3d0d5cf",
+      "pages": [
+        "/avn-house"
+      ],
+      "alt": [
+        "_SP_7386-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_6208b1ac8b344a6293f10e5a146e2ced.jpg",
+      "mediaId": "0a0f8f_6208b1ac8b344a6293f10e5a146e2ced~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_6208b1ac8b344a6293f10e5a146e2ced~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:10.366Z",
+      "bytes": 9414980,
+      "sha256": "a9436f191bda5dd94c0c5e0a9604630b2ffb05e9ce314d6706868bab69c2b6aa",
+      "pages": [
+        "/avn-house"
+      ],
+      "alt": [
+        "_SP_7416-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_4160f03c4bef419b9e02ceb938726a9b.jpg",
+      "mediaId": "0a0f8f_4160f03c4bef419b9e02ceb938726a9b~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_4160f03c4bef419b9e02ceb938726a9b~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:13.442Z",
+      "bytes": 7621823,
+      "sha256": "2c09da8b5bf8198fdd8565379bcb34c8a9138e1d298b2547f8814c071fa0ca86",
+      "pages": [
+        "/avn-house"
+      ],
+      "alt": [
+        "_SP_5855-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_4f0fdd6a643b431db7daf347eee917db.jpg",
+      "mediaId": "0a0f8f_4f0fdd6a643b431db7daf347eee917db~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_4f0fdd6a643b431db7daf347eee917db~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:16.884Z",
+      "bytes": 15644582,
+      "sha256": "3be0217a5ad6d6b8166a3c847d682cd2fd34936fc7d229478156fd097b76aaa0",
+      "pages": [
+        "/level-the-residence"
+      ],
+      "alt": [
+        "AVN_Level1_4754.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_2e8e32a0edb64e6699c8296ea68b9b1e.jpg",
+      "mediaId": "0a0f8f_2e8e32a0edb64e6699c8296ea68b9b1e~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_2e8e32a0edb64e6699c8296ea68b9b1e~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:19.645Z",
+      "bytes": 18893278,
+      "sha256": "78fc987b0074126ddaf089bc4ca6d3a8f65dec63124d61656cfa60d186a24546",
+      "pages": [
+        "/level-the-residence"
+      ],
+      "alt": [
+        "AVN_Level1_4808 copy.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_5e8803d821e64b15808b609985f98880.jpg",
+      "mediaId": "0a0f8f_5e8803d821e64b15808b609985f98880~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_5e8803d821e64b15808b609985f98880~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:24.064Z",
+      "bytes": 19901188,
+      "sha256": "ec2cb135426e4fe9ea9cd109d62e446020b620391412f78d6d86757afde10576",
+      "pages": [
+        "/level-the-residence"
+      ],
+      "alt": [
+        "AVN_Level1_4838(2) copy.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_7909edb897fc4c6cac9bf502a7038504.jpg",
+      "mediaId": "0a0f8f_7909edb897fc4c6cac9bf502a7038504~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_7909edb897fc4c6cac9bf502a7038504~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:26.571Z",
+      "bytes": 7785859,
+      "sha256": "15ca58db96ce0e398b4c38008d3ce2cf15b791ce4c7ea85adf2c8dae46028023",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "1.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_cee57cb17cb14f4eb42a00291d98e6c1.jpg",
+      "mediaId": "0a0f8f_cee57cb17cb14f4eb42a00291d98e6c1~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_cee57cb17cb14f4eb42a00291d98e6c1~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:29.334Z",
+      "bytes": 11533046,
+      "sha256": "f9c8d5c784d8750faa299806668e9170e296458093f05ca66ed5ad5b4d569406",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "2.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_c483c33edbaa48adab7680b505e6a0dc.jpg",
+      "mediaId": "0a0f8f_c483c33edbaa48adab7680b505e6a0dc~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_c483c33edbaa48adab7680b505e6a0dc~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:32.223Z",
+      "bytes": 9613889,
+      "sha256": "1fdba8708422729fd78b589de47bce682dede893c06e295227c80940f9ddf63f",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "3.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_c0556b39828a4172aef4c107e64868f5.jpg",
+      "mediaId": "0a0f8f_c0556b39828a4172aef4c107e64868f5~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_c0556b39828a4172aef4c107e64868f5~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:35.131Z",
+      "bytes": 10341956,
+      "sha256": "2715efcc98f2653f20bfdeb26e865318fdfb6b437e4341ee8768c732462dbeb7",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "12.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_7782bf9cdd6e4db09f766afe97248335.jpg",
+      "mediaId": "0a0f8f_7782bf9cdd6e4db09f766afe97248335~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_7782bf9cdd6e4db09f766afe97248335~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:38.496Z",
+      "bytes": 11863070,
+      "sha256": "bdf18b49a63fd6233a468ff8a07b0976a48bc8143617e143fe3101ccff37d9cd",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "13.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_4ab74ff2034a4ec9befb27c0bb767145.jpg",
+      "mediaId": "0a0f8f_4ab74ff2034a4ec9befb27c0bb767145~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_4ab74ff2034a4ec9befb27c0bb767145~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:41.452Z",
+      "bytes": 10090497,
+      "sha256": "1d2fbddef950527c0bb2dfaef9af66b656e8431471fed5684ad1010d9dee43bf",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "6.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_7d6700b27ebf46359115bdb9741e3a55.jpg",
+      "mediaId": "0a0f8f_7d6700b27ebf46359115bdb9741e3a55~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_7d6700b27ebf46359115bdb9741e3a55~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:43.366Z",
+      "bytes": 7752643,
+      "sha256": "d10e494490d7e505ed673749bf4c4a6a1373343e6dc55bbc5d589279f07ab426",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "8.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_f12dd11a962c4555a8220a9710745b72.jpg",
+      "mediaId": "0a0f8f_f12dd11a962c4555a8220a9710745b72~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_f12dd11a962c4555a8220a9710745b72~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:45.940Z",
+      "bytes": 11011054,
+      "sha256": "a93d2886b4e5b282be7e335b9fc2d6cb67b8615ff9a9ae31e5d56e74ed6493ab",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "5.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_57249e1e4b79474680710b77c56d67ac.jpg",
+      "mediaId": "0a0f8f_57249e1e4b79474680710b77c56d67ac~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_57249e1e4b79474680710b77c56d67ac~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:48.713Z",
+      "bytes": 9292349,
+      "sha256": "3166c93cc6ed9ac83cb7914e61e5d4e272cafa04e084793dca0aee0532e965ec",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "20.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_bdabc48eefe94270b906d97db70bc93f.jpg",
+      "mediaId": "0a0f8f_bdabc48eefe94270b906d97db70bc93f~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_bdabc48eefe94270b906d97db70bc93f~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:51.596Z",
+      "bytes": 9118866,
+      "sha256": "2ea19c3ecdd9e85fef5697067b82320bdc1af539baf8e64120c476ca81397c53",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "21.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_58234cf2bed0434ca69f0c5c6b148b69.jpg",
+      "mediaId": "0a0f8f_58234cf2bed0434ca69f0c5c6b148b69~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_58234cf2bed0434ca69f0c5c6b148b69~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:54.484Z",
+      "bytes": 8546040,
+      "sha256": "83e85816158d4284cd90be93d4058cd0732389e8a05e0010552d7743093cf1ee",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "18.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_51922fb73d35431dba6b3d615d12756b.jpg",
+      "mediaId": "0a0f8f_51922fb73d35431dba6b3d615d12756b~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_51922fb73d35431dba6b3d615d12756b~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:22:56.996Z",
+      "bytes": 10075618,
+      "sha256": "e5a58a80f235043d2c05ff92607c95cd4badcb44b7fc52ffe1d69dc4f723d8a7",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "7.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_d86c559b5e354d7491b4b6a2b2b2a504.jpg",
+      "mediaId": "0a0f8f_d86c559b5e354d7491b4b6a2b2b2a504~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_d86c559b5e354d7491b4b6a2b2b2a504~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:00.000Z",
+      "bytes": 9962201,
+      "sha256": "e93e22f7d7ea1a88759ec380ff5b66936db3479aed09a60b54f73bc2c4d03185",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "26.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_2d30ed4b87794e18b41362544291ba7d.jpg",
+      "mediaId": "0a0f8f_2d30ed4b87794e18b41362544291ba7d~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_2d30ed4b87794e18b41362544291ba7d~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:02.051Z",
+      "bytes": 9623148,
+      "sha256": "7e533a0c59f2bbf0ab4e2a72d58bf8a87613773b53430228b0bdc55cf259c183",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "17.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_41aa21281e554d71a8c843cb4aeb11cb.jpg",
+      "mediaId": "0a0f8f_41aa21281e554d71a8c843cb4aeb11cb~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_41aa21281e554d71a8c843cb4aeb11cb~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:04.504Z",
+      "bytes": 8874178,
+      "sha256": "aeea19fc2a9cb47d4a85bde0ad9a873aca62ea4af7ed85e32298f2f0df0ad5b0",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "24.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_b8d8cfc4ad56424dba82419c44e5e61b.jpg",
+      "mediaId": "0a0f8f_b8d8cfc4ad56424dba82419c44e5e61b~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b8d8cfc4ad56424dba82419c44e5e61b~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:07.100Z",
+      "bytes": 8897659,
+      "sha256": "1b3e0888d98a071b3a6e7190ae48677d3900aceb2be6aa4fa052916b203ad9cf",
+      "pages": [
+        "/khar"
+      ],
+      "alt": [
+        "25.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_aafcece78ad14e5d9f26f521a527c297.jpg",
+      "mediaId": "0a0f8f_aafcece78ad14e5d9f26f521a527c297~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_aafcece78ad14e5d9f26f521a527c297~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:07.783Z",
+      "bytes": 141548,
+      "sha256": "72f648e19a24c1ef84579b6966dd022b5b788bbe095a4c09053301191fe2990d",
+      "pages": [
+        "/l-w-c"
+      ],
+      "alt": [
+        "IMG-20200331-WA0004.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_67795041c35e4ac995b281ea90073c73.jpg",
+      "mediaId": "0a0f8f_67795041c35e4ac995b281ea90073c73~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_67795041c35e4ac995b281ea90073c73~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:09.313Z",
+      "bytes": 4144092,
+      "sha256": "5257a0028e3ffc263ffe092a97e159a839dd4d95d518cc2216026728941a2fde",
+      "pages": [
+        "/l-w-c"
+      ],
+      "alt": [
+        "_SPJ7676-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_63aa9ca9b7e04ce786226fa263dbf1e7.jpg",
+      "mediaId": "0a0f8f_63aa9ca9b7e04ce786226fa263dbf1e7~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_63aa9ca9b7e04ce786226fa263dbf1e7~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:10.674Z",
+      "bytes": 5330457,
+      "sha256": "021ba9ad82744f4dbc7c80d566ccfde7652bdb75b27ce42578339dc82c195d97",
+      "pages": [
+        "/l-w-c"
+      ],
+      "alt": [
+        "_SPJ7834-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_ef71a0af068147f0a82cdf37ba2dcfb5.jpg",
+      "mediaId": "0a0f8f_ef71a0af068147f0a82cdf37ba2dcfb5~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_ef71a0af068147f0a82cdf37ba2dcfb5~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:11.593Z",
+      "bytes": 115940,
+      "sha256": "cc2a7cfa91ccec26b933905b4101b1d69ee1b3baae07289617037e60fb738b6b",
+      "pages": [
+        "/l-w-c"
+      ],
+      "alt": [
+        "IMG-20200331-WA0038.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_ebd77bc4d51b44b68e1eccc2800a5f58.jpg",
+      "mediaId": "0a0f8f_ebd77bc4d51b44b68e1eccc2800a5f58~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_ebd77bc4d51b44b68e1eccc2800a5f58~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:12.146Z",
+      "bytes": 62058,
+      "sha256": "720a01aa708a17bcbe40b07e1d9cebd20277c87fc594cfa5aa00d924c734ef86",
+      "pages": [
+        "/l-w-c"
+      ],
+      "alt": [
+        "IMG-20200331-WA0026.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_740487a7688244edb1238e29937d8667.jpg",
+      "mediaId": "0a0f8f_740487a7688244edb1238e29937d8667~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_740487a7688244edb1238e29937d8667~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:12.820Z",
+      "bytes": 99500,
+      "sha256": "ca78ad7bcd502f690ba112996ff8a705a701c255b001f9333a9bb4e3d15b4f4c",
+      "pages": [
+        "/l-w-c"
+      ],
+      "alt": [
+        "IMG-20200331-WA0027.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_ae7df112cb2248c3a578e27b09aef7c1.jpg",
+      "mediaId": "0a0f8f_ae7df112cb2248c3a578e27b09aef7c1~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_ae7df112cb2248c3a578e27b09aef7c1~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:15.155Z",
+      "bytes": 5854215,
+      "sha256": "09bddf4d0a9ec0d5d5099cdf08aa220f60055634ca2bebd019f02c1743f3cf2d",
+      "pages": [
+        "/l-w-c"
+      ],
+      "alt": [
+        "_SPJ7553-Edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_2447405cc9bc4c4fb522d1591374083f.jpg",
+      "mediaId": "0a0f8f_2447405cc9bc4c4fb522d1591374083f~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_2447405cc9bc4c4fb522d1591374083f~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:15.748Z",
+      "bytes": 130367,
+      "sha256": "9c05325ece2b18e5c3aee36fcb2c580d96cef75b4bdc3c59fb2ed6c5c631a113",
+      "pages": [
+        "/l-w-c"
+      ],
+      "alt": [
+        "IMG-20200331-WA0037.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_47b81fb7e35948c795fd1c6e5251f890.jpg",
+      "mediaId": "0a0f8f_47b81fb7e35948c795fd1c6e5251f890~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_47b81fb7e35948c795fd1c6e5251f890~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:16.538Z",
+      "bytes": 98823,
+      "sha256": "7c44356a14ddbfab815a42e38a4c43d3dfd15ffa42cf9f1399d0cf7bc6f79bd4",
+      "pages": [
+        "/l-w-c"
+      ],
+      "alt": [
+        "IMG-20200331-WA0030.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_c9078d2d74284d6789308376d373e0a7.jpg",
+      "mediaId": "0a0f8f_c9078d2d74284d6789308376d373e0a7~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_c9078d2d74284d6789308376d373e0a7~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:19.875Z",
+      "bytes": 16701118,
+      "sha256": "ae2757050e00cb8278d661347f0807090677b3f36e66ed95bdcf9f35d05e3f15",
+      "pages": [
+        "/tt-house"
+      ],
+      "alt": [
+        "DSCF8435.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_840edbe2285a48fc8931a2c9dfb82a59.jpg",
+      "mediaId": "0a0f8f_840edbe2285a48fc8931a2c9dfb82a59~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_840edbe2285a48fc8931a2c9dfb82a59~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:22.546Z",
+      "bytes": 12261964,
+      "sha256": "8b62a363772b1115a3bba379f9729bb393b81b202c08f9956088c501e7f50029",
+      "pages": [
+        "/tt-house"
+      ],
+      "alt": [
+        "DSCF8569.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_6e1211e479fc486ca9429d67d6cd3153.jpg",
+      "mediaId": "0a0f8f_6e1211e479fc486ca9429d67d6cd3153~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_6e1211e479fc486ca9429d67d6cd3153~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:27.500Z",
+      "bytes": 23690378,
+      "sha256": "4967a595061c787bf56ad407cd36853b5635d8a46d52cdeee4c6a8f04d1c0d71",
+      "pages": [
+        "/tt-house"
+      ],
+      "alt": [
+        "DSCF8481.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_ec146638c11a4a32881c3218506768b3.jpg",
+      "mediaId": "0a0f8f_ec146638c11a4a32881c3218506768b3~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_ec146638c11a4a32881c3218506768b3~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:30.567Z",
+      "bytes": 10571475,
+      "sha256": "19ee759a9542a392755c22593daac9bd06a113ac7f629dd3e1ded7562462f228",
+      "pages": [
+        "/tt-house"
+      ],
+      "alt": [
+        "DSCF8291-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_b35a320485af4fc4829ecd8377eb71e6.jpg",
+      "mediaId": "0a0f8f_b35a320485af4fc4829ecd8377eb71e6~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_b35a320485af4fc4829ecd8377eb71e6~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:33.853Z",
+      "bytes": 14870967,
+      "sha256": "75b75eec26cd7a3864458cf79a141f3460b8ed081c2eac1a98dab70d73a86213",
+      "pages": [
+        "/tt-house"
+      ],
+      "alt": [
+        "DSCF8311.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_02db021ee72940d292640349fa40d51c.jpg",
+      "mediaId": "0a0f8f_02db021ee72940d292640349fa40d51c~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_02db021ee72940d292640349fa40d51c~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:37.483Z",
+      "bytes": 18018382,
+      "sha256": "696c7abe2e9c30d404064a4b73891db4f74c3e43d063713f9db248343232cca1",
+      "pages": [
+        "/tt-house"
+      ],
+      "alt": [
+        "DSCF8447.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_9790e9bb19324ab6bb6ea7b414d3ae8e.jpg",
+      "mediaId": "0a0f8f_9790e9bb19324ab6bb6ea7b414d3ae8e~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_9790e9bb19324ab6bb6ea7b414d3ae8e~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:40.665Z",
+      "bytes": 15447182,
+      "sha256": "f7da0f4ad1ae4bdf7a6e63049b9103cd78f7bf68b5cc8e8bde46a77c231eb968",
+      "pages": [
+        "/tt-house"
+      ],
+      "alt": [
+        "DSCF8339.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_6bb2341220af4c53b809cbb07a0a31be.jpg",
+      "mediaId": "0a0f8f_6bb2341220af4c53b809cbb07a0a31be~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_6bb2341220af4c53b809cbb07a0a31be~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:43.147Z",
+      "bytes": 13326248,
+      "sha256": "0d88cecbabcf8c773bc5783e3bb980390835d64e359ef15a30fda695b2bbb852",
+      "pages": [
+        "/tt-house"
+      ],
+      "alt": [
+        "DSCF8396.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_f61feb5cdfe04fe2b65afefc701a523e.jpg",
+      "mediaId": "0a0f8f_f61feb5cdfe04fe2b65afefc701a523e~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_f61feb5cdfe04fe2b65afefc701a523e~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:46.452Z",
+      "bytes": 14440419,
+      "sha256": "c07491f1b756152b046a1fcbaadfb210880f95e1da8f96a6e7e61bde78e80f30",
+      "pages": [
+        "/india-bulls-blu"
+      ],
+      "alt": [
+        "DSCF9239-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_d1570522654447d781cdb0fc7f25991b.jpg",
+      "mediaId": "0a0f8f_d1570522654447d781cdb0fc7f25991b~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_d1570522654447d781cdb0fc7f25991b~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:49.736Z",
+      "bytes": 13246264,
+      "sha256": "767c84f49098a6d3ec17c3e79ec4694c12bc5130bf3b150afb49f207653c0114",
+      "pages": [
+        "/india-bulls-blu"
+      ],
+      "alt": [
+        "DSCF9055-HDR (1).jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_839db62e9ab74b70a9fb02df989187d5.jpg",
+      "mediaId": "0a0f8f_839db62e9ab74b70a9fb02df989187d5~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_839db62e9ab74b70a9fb02df989187d5~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:52.569Z",
+      "bytes": 14186100,
+      "sha256": "1d34bbb6df8e5dbb9af71f585cf1cdd8576b04ba9a40e4d3462bc6e0aed4e0ec",
+      "pages": [
+        "/india-bulls-blu"
+      ],
+      "alt": [
+        "DSCF9112-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_0b47311cb7464ac6b7578aca36c71e35.jpg",
+      "mediaId": "0a0f8f_0b47311cb7464ac6b7578aca36c71e35~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_0b47311cb7464ac6b7578aca36c71e35~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:56.159Z",
+      "bytes": 11289594,
+      "sha256": "b82841643a2d5f154932da72343925925f86155563c64be1f770236f79bfc7ba",
+      "pages": [
+        "/india-bulls-blu"
+      ],
+      "alt": [
+        "DSCF9209-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_827fa611deaa4271a0dc5eed8dc285cc.jpg",
+      "mediaId": "0a0f8f_827fa611deaa4271a0dc5eed8dc285cc~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_827fa611deaa4271a0dc5eed8dc285cc~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:23:59.634Z",
+      "bytes": 14340895,
+      "sha256": "5719fdf2df12aefd3779ab6e8efec21bdca9e3c15eeb42f768350c20a0e4b7e4",
+      "pages": [
+        "/india-bulls-blu"
+      ],
+      "alt": [
+        "DSCF9279-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_2718394c870f4f398fb559915de9b984.jpg",
+      "mediaId": "0a0f8f_2718394c870f4f398fb559915de9b984~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_2718394c870f4f398fb559915de9b984~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:02.192Z",
+      "bytes": 12727409,
+      "sha256": "26d95ad53718f4ee45c2b96b34b9ccdcefaad2cecb072972dde059f74bb1d01c",
+      "pages": [
+        "/india-bulls-blu"
+      ],
+      "alt": [
+        "DSCF9311-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_9473c0c143d541559aa496fdb5b9f7fe.jpg",
+      "mediaId": "0a0f8f_9473c0c143d541559aa496fdb5b9f7fe~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_9473c0c143d541559aa496fdb5b9f7fe~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:05.693Z",
+      "bytes": 13760637,
+      "sha256": "9e352fd481747a5c75b6cf497614c12336a1797ac4d3034f031fcb571c6249d3",
+      "pages": [
+        "/india-bulls-blu"
+      ],
+      "alt": [
+        "DSCF9100-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_15d71120c923461287dd022e60acade1.jpg",
+      "mediaId": "0a0f8f_15d71120c923461287dd022e60acade1~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_15d71120c923461287dd022e60acade1~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:08.776Z",
+      "bytes": 12343246,
+      "sha256": "e962bd53a6c6f91cc38ac2c5285433b48aa960b30625155041ab373bed1de893",
+      "pages": [
+        "/india-bulls-blu"
+      ],
+      "alt": [
+        "DSCF9091-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_333ead3aa7824b1883997e86c8c6115b.jpg",
+      "mediaId": "0a0f8f_333ead3aa7824b1883997e86c8c6115b~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_333ead3aa7824b1883997e86c8c6115b~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:10.915Z",
+      "bytes": 8126014,
+      "sha256": "96e139ce70c43f2bc596b3cf4951b1b2ef04db174c63831fc1f468d975d467e4",
+      "pages": [
+        "/india-bulls-blu"
+      ],
+      "alt": [
+        "DSCF9221-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_eea49337ef2a4ad883874251f164b205.jpg",
+      "mediaId": "0a0f8f_eea49337ef2a4ad883874251f164b205~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_eea49337ef2a4ad883874251f164b205~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:13.520Z",
+      "bytes": 11504758,
+      "sha256": "0a3aec28cf791ea4cca283870e41d522b5f7baa7e339197cde5e02585036c494",
+      "pages": [
+        "/india-bulls-blu"
+      ],
+      "alt": [
+        "DSCF9343-HDR.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_a409cbf566b444908b39452481400d5e.jpg",
+      "mediaId": "0a0f8f_a409cbf566b444908b39452481400d5e~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_a409cbf566b444908b39452481400d5e~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:17.711Z",
+      "bytes": 18691885,
+      "sha256": "f8bd6470a9ad45b6c5e1bb794e1106930cfb6f0427a1ebc7eac02980bd3836a6",
+      "pages": [
+        "/n-house"
+      ],
+      "alt": [
+        "AVN Shah Juhu-13- edited.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_f7b65f2bdb934ecc89bf15a0dd9f330f.jpg",
+      "mediaId": "0a0f8f_f7b65f2bdb934ecc89bf15a0dd9f330f~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_f7b65f2bdb934ecc89bf15a0dd9f330f~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:20.471Z",
+      "bytes": 17140089,
+      "sha256": "2c7433b98835a1b7243d3748dbcab8f59968402911ae0618effa503da437078e",
+      "pages": [
+        "/n-house"
+      ],
+      "alt": [
+        "AVN Shah Juhu-158- editted.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_09968298c3cd4b5587afee26798c1866.jpg",
+      "mediaId": "0a0f8f_09968298c3cd4b5587afee26798c1866~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_09968298c3cd4b5587afee26798c1866~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:23.602Z",
+      "bytes": 14802707,
+      "sha256": "c6304601ca88ac8c5e7e98ff5be4c77cd50d942f8d2159e1861362e1bbe3e15a",
+      "pages": [
+        "/n-house"
+      ],
+      "alt": [
+        "AVN Shah Juhu-264.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_56359fbd21114323bc40e659367bae53.jpg",
+      "mediaId": "0a0f8f_56359fbd21114323bc40e659367bae53~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_56359fbd21114323bc40e659367bae53~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:27.720Z",
+      "bytes": 19623548,
+      "sha256": "48a8882db353aa3f92656802ffd6c9d4f942866e5dc0b301d9c64f2a9e41f255",
+      "pages": [
+        "/n-house"
+      ],
+      "alt": [
+        "AVN Shah Juhu-222.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_3bd50ba698214cabaeead6909e363949.jpg",
+      "mediaId": "0a0f8f_3bd50ba698214cabaeead6909e363949~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_3bd50ba698214cabaeead6909e363949~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:30.951Z",
+      "bytes": 15467956,
+      "sha256": "a598c2d67b64e3885175452b1d780f365f157a718e16c87888af74072b1f7211",
+      "pages": [
+        "/n-house"
+      ],
+      "alt": [
+        "AVN Shah Juhu-327.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_4f28a05e22894a0db179676fcb9e6d68.jpg",
+      "mediaId": "0a0f8f_4f28a05e22894a0db179676fcb9e6d68~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_4f28a05e22894a0db179676fcb9e6d68~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:34.569Z",
+      "bytes": 15847865,
+      "sha256": "ae9bf45e2679e513593e93e6a0d88a25c7a0ed4474fe7eb38aef7c7a952e931e",
+      "pages": [
+        "/n-house"
+      ],
+      "alt": [
+        "AVN Shah Juhu-122edit.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_59fa7bda0a9d425e8f64b4a8d35716d3.jpg",
+      "mediaId": "0a0f8f_59fa7bda0a9d425e8f64b4a8d35716d3~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_59fa7bda0a9d425e8f64b4a8d35716d3~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:37.561Z",
+      "bytes": 16442303,
+      "sha256": "ec9f763dad9ad6eab791d83ffa0b15378b91203a79a469c78fbcc2fcb49a1931",
+      "pages": [
+        "/n-house"
+      ],
+      "alt": [
+        "AVN Shah Juhu-181.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_0fb6adefba3d4b588465d908ea154578.jpg",
+      "mediaId": "0a0f8f_0fb6adefba3d4b588465d908ea154578~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_0fb6adefba3d4b588465d908ea154578~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:40.744Z",
+      "bytes": 13830913,
+      "sha256": "34d7a65a22b5fdd4ea7a779edb4ee62d7f6333d9801fd009b24b4ae0acf72645",
+      "pages": [
+        "/n-house"
+      ],
+      "alt": [
+        "AVN Shah Juhu-231.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_32c7f69aa7d442b6a4760aef074dcfbf.jpg",
+      "mediaId": "0a0f8f_32c7f69aa7d442b6a4760aef074dcfbf~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_32c7f69aa7d442b6a4760aef074dcfbf~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:44.341Z",
+      "bytes": 14002429,
+      "sha256": "ed19928b480421b7220b6df1a4e8ee943d15e6d10345084e34a4bf5694fe8dd0",
+      "pages": [
+        "/n-house"
+      ],
+      "alt": [
+        "AVN Shah Juhu-344.jpg"
+      ]
+    },
+    {
+      "file": "0a0f8f_dd2b8459f0724d21ad2ed91d465df9d3.jpg",
+      "mediaId": "0a0f8f_dd2b8459f0724d21ad2ed91d465df9d3~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/0a0f8f_dd2b8459f0724d21ad2ed91d465df9d3~mv2.jpg",
+      "retrievedAt": "2026-12-20T08:24:46.344Z",
+      "bytes": 12316818,
+      "sha256": "fc8835a38330fd8303139d1cdb847a3ca6fc090f88f39eb5a236e25f76d05522",
+      "pages": [
+        "/n-house"
+      ],
+      "alt": [
+        "AVN Shah Juhu-414.jpg"
+      ]
+    },
+    {
+      "file": "a1d4305612594e328561bcc516395019.jpg.jpg",
+      "mediaId": "a1d4305612594e328561bcc516395019.jpg",
+      "source": "https://static.wixstatic.com/media/a1d4305612594e328561bcc516395019.jpg",
+      "retrievedAt": "2026-12-20T08:24:48.067Z",
+      "bytes": 5591704,
+      "sha256": "5bb7cb27aa63fac60b6e38054d2b851d191829b6df0cfd299e68364675f1d588",
+      "pages": [
+        "/4th-project",
+        "/5th-project",
+        "/6th-project"
+      ],
+      "alt": []
+    },
+    {
+      "file": "0036a46acef14cf09ece7955774367a5.jpg.jpg",
+      "mediaId": "0036a46acef14cf09ece7955774367a5.jpg",
+      "source": "https://static.wixstatic.com/media/0036a46acef14cf09ece7955774367a5.jpg",
+      "retrievedAt": "2026-12-20T08:24:50.984Z",
+      "bytes": 13025229,
+      "sha256": "41ae0690aa4d09700455ab376d09650c1002ac35b0a1ea0ef937ff8ab965cc02",
+      "pages": [
+        "/4th-project"
+      ],
+      "alt": []
+    },
+    {
+      "file": "fd3af1d860fc493d9655961c44e02fad.jpg.jpg",
+      "mediaId": "fd3af1d860fc493d9655961c44e02fad.jpg",
+      "source": "https://static.wixstatic.com/media/fd3af1d860fc493d9655961c44e02fad.jpg",
+      "retrievedAt": "2026-12-20T08:24:52.570Z",
+      "bytes": 1816678,
+      "sha256": "e44ed6408320c64cba026aa367b395cd1756802964b116468431a61dff638977",
+      "pages": [
+        "/5th-project"
+      ],
+      "alt": []
+    },
+    {
+      "file": "45742a76acf945fca7184c87d3241f9e.jpg.jpg",
+      "mediaId": "45742a76acf945fca7184c87d3241f9e.jpg",
+      "source": "https://static.wixstatic.com/media/45742a76acf945fca7184c87d3241f9e.jpg",
+      "retrievedAt": "2026-12-20T08:24:55.016Z",
+      "bytes": 5332797,
+      "sha256": "21e92a6466d5e93c998e4a9c05f0aec3c6df64aaddca391189a810a944a689d6",
+      "pages": [
+        "/6th-project"
+      ],
+      "alt": []
+    }
+  ]
+}

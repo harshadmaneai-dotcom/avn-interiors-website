@@ -1,0 +1,123 @@
+{
+  "projectId": "09-avn-interiors",
+  "retrievedAt": "2026-12-20T08:30:00.000Z",
+  "evidence": [
+    {
+      "claim": "Business name is AVN Interiors, an interior design studio in Mumbai.",
+      "source": "https://www.avninteriors.com/",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "Site title: 'HOME | Avn Interiors'. Services listed: Residential, Commercial, Workplace."
+    },
+    {
+      "claim": "Founder and director is Aditi Vora Nair, an interior designer and graduate of the American University of Sharjah and the Kent Institute of Art & Design (UK).",
+      "source": "https://www.avninteriors.com/about",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "Quoted from the About page."
+    },
+    {
+      "claim": "AVN was founded in 2011 by Aditi Nair after working with architects Kamal Malik and Vinu Chadha.",
+      "source": "https://www.avninteriors.com/about",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "About page, 'Our Story'."
+    },
+    {
+      "claim": "Named 'Leading Interior Design Firm of 2019' in Maharashtra and a 'Best of Houzz 2019' winner.",
+      "source": "https://www.avninteriors.com/about",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "About page, 'Our Story'."
+    },
+    {
+      "claim": "Studio address: Soni House, 4th N.S Road, JVPD Scheme, Vile Parle W, Mumbai 400056, Maharashtra, India.",
+      "source": "https://www.avninteriors.com/contact",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "Also shown in site footer on every page."
+    },
+    {
+      "claim": "Phone +91 9819690329; emails info@avninteriors.com and aditivoranair@avninteriors.com.",
+      "source": "https://www.avninteriors.com/contact",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "Contact page."
+    },
+    {
+      "claim": "Instagram @avninteriors and Pinterest profile links.",
+      "source": "https://www.avninteriors.com/",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "Footer social links."
+    },
+    {
+      "claim": "Portfolio of 15 projects: Tranquility (Juhu, 4000 sqft, 2023), H House (Malabar Hill, 6000 sqft, 2020), V House (Baner Pune, 2400 sqft, 2019), A House (Kandla Kutch, 3600 sqft, 2020), L S Office (Mumbai, 1005 sqft, 2018), K House (Santacruz, 2800 sqft, 2015), M House (Thane, 3600 sqft, 2018), L House (Bandra, 1800 sqft, 2021), AVN House (Juhu, 1400 sqft, 2018), Level - The Residences (Andheri, 944 sqft, 2021), Aikyam (Khar, 3500 sqft, 2023), LWC / Lodha World Crest (Lower Parel, 2150 sqft, 2019), T T House (Andheri, 1350 sqft, 2021), Indiabulls Blu (Worli, 1000 sqft, 2021), N House (Juhu, 1300 sqft, 2019).",
+      "source": "https://www.avninteriors.com/portfolio and each project page",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "Names, locations, areas and years read from portfolio and project pages. Portfolio labels the L S Office under its pages list; it is the only workplace project."
+    },
+    {
+      "claim": "Team: Shraddha Jain (PA, Interior Designer), Danish Shaikh (3D Visualiser), Forum Shah (Interior Designer), Pranali Gaikar (Interior Designer), Vansh Vedant (3D Visualiser), Poonam Pawar (Interior Designer), Priyanka Gohil (Interior Designer), Ashish Mestri (3D Visualiser), Shubham Rode (Interior Designer).",
+      "source": "https://www.avninteriors.com/about",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "About page, 'Meet our crew'."
+    },
+    {
+      "claim": "Client testimonial from Kashish Mirani: 'It was a nice experience, I liked her choices and trusted her with pretty much everything. Not to mention we were quite in sync throughout the design & execution phase.'",
+      "source": "https://www.avninteriors.com/",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "Also on the About page."
+    },
+    {
+      "claim": "Press features: Architectural Digest (Bandra apartment with sea views; Gandhidham family home), India Today (Mumbai penthouse), Delightfull (Best interior designers in Mumbai), Archisense (Penthouse 2), Good Homes (volumes and colours; Name to know: Aditi Vora Nair), Pinterest (V Residence).",
+      "source": "https://www.avninteriors.com/digital-features and https://www.avninteriors.com/magzine-features",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "Headlines, short excerpts and links as published by AVN Interiors."
+    },
+    {
+      "claim": "Vision statement: 'Every space has a story. We believe that if the space inspires you, it will inspire others.' Aim: 'Creating joy with her designs'.",
+      "source": "https://www.avninteriors.com/about",
+      "sourceType": "official website",
+      "retrievedAt": "2026-12-20",
+      "confidence": "high",
+      "branch": "Mumbai",
+      "notes": "Site copy has minor typo ('LET US BRINGS YOUR TO LIFE'); corrected for the new site."
+    },
+    {
+      "claim": "The 10-step process, FAQ answers, per-project descriptions and 'You receive' lines are studio-written copy prepared from standard interior-design practice and AVN's published facts.",
+      "source": "inferred copy",
+      "sourceType": "agent-authored",
+      "retrievedAt": "2026-12-20",
+      "confidence": "medium",
+      "branch": "Mumbai",
+      "notes": "Not published on the original site. Owner should review before launch."
+    }
+  ]
+}

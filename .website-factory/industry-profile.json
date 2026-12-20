@@ -1,0 +1,41 @@
+{
+  "industry": "unclassified",
+  "detectedFrom": "user-supplied identifier",
+  "requiredResearch": [
+    "identity",
+    "offerings",
+    "audience",
+    "locations or service area",
+    "conversion goals",
+    "brand assets",
+    "source verification"
+  ],
+  "optionalResearch": [
+    "history",
+    "team",
+    "reviews",
+    "pricing",
+    "credentials",
+    "FAQs"
+  ],
+  "terminology": [],
+  "customerJourney": [
+    "discover",
+    "evaluate",
+    "contact or purchase"
+  ],
+  "likelyPages": [
+    "home",
+    "about",
+    "offerings",
+    "contact"
+  ],
+  "risks": [
+    "Do not infer regulated claims, prices, credentials or guarantees."
+  ],
+  "needsHumanVerification": [
+    "business identity",
+    "high-impact factual claims",
+    "asset usage rights"
+  ]
+}

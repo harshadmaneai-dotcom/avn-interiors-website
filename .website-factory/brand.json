@@ -1,0 +1,33 @@
+{
+  "observed": {
+    "name": "AVN Interiors",
+    "logo": "AVN logo lockup, public Wix media 0a0f8f_8c0dab294c0e43a6a9bfa54cce0f12ce; favicon 0a0f8f_6569583d51bd4b75b0e96b545405ce27 (used as /favicon.png)",
+    "voice": ["Warm and personal", "Design-led", "Story-first", "Confident but not loud"],
+    "recurringPhrases": [
+      "Every space has a story.",
+      "Bespoke spaces designed to enhance everyday living.",
+      "Modern interiors that rise above trend and follow timeless principles of design.",
+      "Creating joy with design."
+    ],
+    "source": "https://www.avninteriors.com/ and /about (retrieved 2026-12-20)",
+    "confidence": "high for phrases and facts; medium for inferred voice traits"
+  },
+  "designImplementation": {
+    "strategy": "Exact Reference — the reference site's design system (tokens, typography, layout, components, motion) is preserved.",
+    "tokens": {
+      "sand": "#D9CAB7",
+      "cream": "#FAF5EE",
+      "shell": "#F3ECE1",
+      "paper": "#FFFAF2",
+      "ink": "#2D2926",
+      "ink70": "#5B534B",
+      "ink45": "#8C8378",
+      "line": "#DED4C6",
+      "accent": "#A8763F",
+      "accentSoft": "#C79A63",
+      "displayFont": "Fraunces 300 (SOFT 0, WONK 0, opsz 144)",
+      "textFont": "Inter 200–600"
+    },
+    "identityReplacement": "Reference brand marks (TDI / The Design Interior) are replaced by AVN / Interiors and AVN wordmark in the footer. Reference copy and photography are not used."
+  }
+}
